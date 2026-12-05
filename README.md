@@ -135,8 +135,7 @@ Qué revisan:
 
 ## Licencia
 
-El código es MIT (`LICENSE`). Autores: Marcelo Treviño Velázquez, Aarón Vicente Oliva Alemán, Andrés Antonio
-Palacios Treviño y Daniel Iván González Morejón.
+El código es MIT (`LICENSE`). Autor: Marcelo Treviño Velázquez.
 
 ## Licencias de terceros
 
