@@ -1,0 +1,401 @@
+qid,pid,category,today,text
+costo_01,costo_01_p01,sinonimo,,¿Cuánto se gastó en calefacción en el compartimento TheAutomators a lo largo de la semana del 2020-03-02 al 2020-03-08? Dame la cifra en €/m2.
+costo_01,costo_01_p02,sinonimo,,¿A cuánto ascendió el costo de calentar el compartimento TheAutomators en la semana que va del 2020-03-02 al 2020-03-08? Exprésalo en €/m2.
+costo_01,costo_01_p03,fecha_formato,,¿Cuánto costó la calefacción en el compartimento TheAutomators durante la semana del 2 al 8 de marzo de 2020? Responde en €/m2.
+costo_01,costo_01_p04,fecha_formato,,¿Cuánto costó la calefacción en el compartimento TheAutomators del 02/03/2020 al 08/03/2020? Responde en €/m2.
+costo_01,costo_01_p05,orden,,"Durante la semana del 2020-03-02 al 2020-03-08, ¿cuánto costó la calefacción en el compartimento TheAutomators? Responde en €/m2."
+costo_01,costo_01_p06,orden,,"En €/m2 y para el compartimento TheAutomators, ¿la calefacción cuánto costó durante la semana del 2020-03-02 al 2020-03-08?"
+costo_01,costo_01_p07,abreviatura,,"Costo calef. comp. TheAutomators, sem. del 2020-03-02 al 2020-03-08 (€/m2)?"
+costo_01,costo_01_p08,fecha_relativa,2020-03-11,¿Cuánto costó la calefacción en el compartimento TheAutomators la semana pasada? Responde en €/m2.
+costo_01,costo_01_p09,typo,,¿Cuánto costó la calefacicón en el compartimento TheAutomators durante la semana del 2020-03-02 al 2020-03-08? Responde en €/m2.
+costo_01,costo_01_p10,mixta,,"Semana ISO 10 de 2020, TheAutomators: ¿cuánto se pagó de calefacción por m2, en euros?"
+costo_02,costo_02_p01,sinonimo,,¿Cuál fue el gasto en electricidad para la iluminación del compartimento Digilog en marzo de 2020? Lo necesito en €/m2.
+costo_02,costo_02_p02,sinonimo,,¿Qué importe se pagó por la energía eléctrica de las lámparas en el compartimento Digilog a lo largo de marzo de 2020? Indícalo en €/m2.
+costo_02,costo_02_p03,fecha_formato,,¿Cuánto costó la electricidad de iluminación en el compartimento Digilog durante 2020-03? Responde en €/m2.
+costo_02,costo_02_p04,fecha_formato,,¿Cuánto costó la electricidad de iluminación en el compartimento Digilog del 1 al 31 de marzo de 2020? Responde en €/m2.
+costo_02,costo_02_p05,orden,,"En el compartimento Digilog, durante el mes de marzo de 2020, ¿cuánto costó la electricidad de iluminación? Responde en €/m2."
+costo_02,costo_02_p06,orden,,"La electricidad de iluminación, ¿cuánto costó durante el mes de marzo de 2020 en el compartimento Digilog? Responde en €/m2."
+costo_02,costo_02_p07,abreviatura,,"Costo elec. ilum. en comp. Digilog, mar. 2020, en €/m2."
+costo_02,costo_02_p08,fecha_relativa,2020-04-14,¿Cuánto costó la electricidad de iluminación en el compartimento Digilog el mes pasado? Responde en €/m2.
+costo_02,costo_02_p09,typo,,¿Cuánto costó la electricidad de ilumniación en el compartimento Digilog durante el mes de marzo de 2020? Respnde en €/m2.
+costo_02,costo_02_p10,mixta,2020-03-31,"Oye, ¿cuánto nos salió la electricidad de las lámparas en Digilog en lo que va del mes? En €/m2, porfa."
+costo_03,costo_03_p01,sinonimo,,¿Cuánto se gastó en CO2 en el compartimento IUACAAS a lo largo de la temporada completa (del 2019-12-16 al 2020-05-29)? Dalo en €/m2.
+costo_03,costo_03_p02,sinonimo,,"¿Qué costo tuvo el dióxido de carbono dosificado en el compartimento IUACAAS en todo el ciclo, del 2019-12-16 al 2020-05-29? En euros por metro cuadrado."
+costo_03,costo_03_p03,fecha_formato,,¿Cuánto costó el CO2 en el compartimento IUACAAS durante toda la temporada (del 16 de diciembre de 2019 al 29 de mayo de 2020)? Responde en €/m2.
+costo_03,costo_03_p04,fecha_formato,,¿Cuánto costó el CO2 en el compartimento IUACAAS durante toda la temporada (16/12/2019 - 29/05/2020)? Responde en €/m2.
+costo_03,costo_03_p05,orden,,"Durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿cuánto costó el CO2 en el compartimento IUACAAS? Responde en €/m2."
+costo_03,costo_03_p06,orden,,"Responde en €/m2: en el compartimento IUACAAS, ¿el CO2 cuánto costó durante toda la temporada (del 2019-12-16 al 2020-05-29)?"
+costo_03,costo_03_p07,abreviatura,,"Costo CO2, comp. IUACAAS, temporada completa (2019-12-16 a 2020-05-29), €/m2?"
+costo_03,costo_03_p08,fecha_relativa,2020-05-29,¿Cuánto ha costado el CO2 en el compartimento IUACAAS en lo que va de la temporada? Responde en €/m2.
+costo_03,costo_03_p09,typo,,¿Cuánto costó el CO2 en el compartimeto IUACAAS durante toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en €/m2.
+costo_03,costo_03_p10,mixta,,"IUACAAS, del 16/12/2019 al 29/05/2020: gasto total en CO2, en €/m2?"
+costo_04,costo_04_p01,sinonimo,,¿Cuánto se pagó de mano de obra en el compartimento Reference en la semana del 2020-02-03 al 2020-02-09? Dímelo en €/m2.
+costo_04,costo_04_p02,sinonimo,,"¿Cuál fue el costo laboral del compartimento Reference a lo largo de la semana comprendida entre el 2020-02-03 y el 2020-02-09? En €/m2, por favor."
+costo_04,costo_04_p03,fecha_formato,,¿Cuánto costó la mano de obra en el compartimento Reference durante la semana del lunes 3 al domingo 9 de febrero de 2020? Responde en €/m2.
+costo_04,costo_04_p04,fecha_formato,,¿Cuánto costó la mano de obra en el compartimento Reference durante la semana 2020-W06? Responde en €/m2.
+costo_04,costo_04_p05,orden,,"En el compartimento Reference, ¿cuánto costó la mano de obra durante la semana del 2020-02-03 al 2020-02-09? Responde en €/m2."
+costo_04,costo_04_p06,orden,,"Durante la semana del 2020-02-03 al 2020-02-09 la mano de obra en el compartimento Reference, ¿cuánto costó? Responde en €/m2."
+costo_04,costo_04_p07,abreviatura,,"Costo MO comp. Reference, sem. 2020-02-03 al 2020-02-09, en €/m2."
+costo_04,costo_04_p08,fecha_relativa,2020-02-10,¿Cuánto costó la mano de obra en el compartimento Reference en la semana que terminó ayer? Responde en €/m2.
+costo_04,costo_04_p09,typo,,¿Cuánto costó la mnao de obra en el compartimento Reference durante la semana del 2020-02-03 al 2020-02-09? Responde en €/m2.
+costo_04,costo_04_p10,mixta,,"Del 03/02/2020 al 09/02/2020, ¿qué gasto en personal (mano de obra) hubo en Reference? En €/m2."
+costo_05,costo_05_p01,sinonimo,,¿Cuánto dinero se fue en calefacción en el compartimento AICU en abril de 2020? Responde en €/m2.
+costo_05,costo_05_p02,sinonimo,,¿De cuánto fue el costo por calentar el compartimento AICU en el transcurso de abril de 2020? Expresado en €/m2.
+costo_05,costo_05_p03,fecha_formato,,¿Cuánto costó la calefacción en el compartimento AICU durante 04/2020? Responde en €/m2.
+costo_05,costo_05_p04,fecha_formato,,¿Cuánto costó la calefacción en el compartimento AICU del 2020-04-01 al 2020-04-30? Responde en €/m2.
+costo_05,costo_05_p05,orden,,"Durante el mes de abril de 2020, ¿cuánto costó en el compartimento AICU la calefacción? Responde en €/m2."
+costo_05,costo_05_p06,orden,,"Compartimento AICU, mes de abril de 2020: ¿la calefacción cuánto costó? Responde en €/m2."
+costo_05,costo_05_p07,abreviatura,,"¿Costo de calef. en comp. AICU, abr. 2020? (€/m2)"
+costo_05,costo_05_p08,fecha_relativa,2020-05-06,¿Cuánto costó la calefacción en el compartimento AICU durante el mes pasado? Responde en €/m2.
+costo_05,costo_05_p09,typo,,¿Cuánto costó la calefacción en el compartimento AICU durante el mes de abirl de 2020? Responde en €/m2.
+costo_05,costo_05_p10,mixta,2020-04-30,cuanto llevamos gastado en calefaccion en AICU este mes? en €/m2
+costo_06,costo_06_p01,sinonimo,,¿Cuánto se pagó por la electricidad de las lámparas en el compartimento Automatoes en la semana del 2019-12-30 al 2020-01-05? En €/m2.
+costo_06,costo_06_p02,sinonimo,,"¿Qué gasto, en euros por m2, supuso la energía eléctrica de iluminación en el compartimento Automatoes durante la semana del 2019-12-30 al 2020-01-05?"
+costo_06,costo_06_p03,fecha_formato,,¿Cuánto costó la electricidad de iluminación en el compartimento Automatoes durante la semana del 30 de diciembre de 2019 al 5 de enero de 2020? Responde en €/m2.
+costo_06,costo_06_p04,fecha_formato,,¿Cuánto costó la electricidad de iluminación en el compartimento Automatoes durante la semana ISO 2020-W01? Responde en €/m2.
+costo_06,costo_06_p05,orden,,"Durante la semana del 2019-12-30 al 2020-01-05, ¿cuánto costó en el compartimento Automatoes la electricidad de iluminación? Responde en €/m2."
+costo_06,costo_06_p06,orden,,"¿En el compartimento Automatoes cuánto costó, durante la semana del 2019-12-30 al 2020-01-05, la electricidad de iluminación? Responde en €/m2."
+costo_06,costo_06_p07,abreviatura,,"Costo electr. de ilum., comp. Automatoes, sem. 2019-12-30 / 2020-01-05, €/m2."
+costo_06,costo_06_p08,fecha_relativa,2020-01-09,¿Cuánto costó la electricidad de iluminación en el compartimento Automatoes durante la semana pasada? Responde en €/m2.
+costo_06,costo_06_p09,typo,,¿Cuánto costó la electrcidad de iluminación en el compartimento Automatoes durante la semana del 2019-12-30 al 2020-01-05? Responde en €/m2.
+costo_06,costo_06_p10,mixta,,"Automatoes, sem. del lunes 30 de diciembre de 2019 al domingo 5 de enero de 2020: costo de la electricidad de iluminación en €/m2?"
+costo_07,costo_07_p01,sinonimo,,¿Cuánto se pagó por el CO2 en el compartimento TheAutomators en la temporada entera (del 2019-12-16 al 2020-05-29)? Respuesta en €/m2.
+costo_07,costo_07_p02,sinonimo,,¿Cuál fue el gasto por CO2 en el compartimento TheAutomators a lo largo de toda la campaña (del 2019-12-16 al 2020-05-29)? Dalo en €/m2.
+costo_07,costo_07_p03,fecha_formato,,¿Cuánto costó el CO2 en el compartimento TheAutomators durante toda la temporada (del 16-12-2019 al 29-05-2020)? Responde en €/m2.
+costo_07,costo_07_p04,fecha_formato,,¿Cuánto costó el CO2 en el compartimento TheAutomators durante toda la temporada (entre el 16 de diciembre de 2019 y el 29 de mayo de 2020)? Responde en €/m2.
+costo_07,costo_07_p05,orden,,"En el compartimento TheAutomators, durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿cuánto costó el CO2? Responde en €/m2."
+costo_07,costo_07_p06,orden,,"El CO2 en el compartimento TheAutomators, ¿cuánto costó durante toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en €/m2."
+costo_07,costo_07_p07,abreviatura,,Comp. TheAutomators: costo CO2 de toda la temporada (2019-12-16 al 2020-05-29) en €/m2.
+costo_07,costo_07_p08,fecha_relativa,2020-05-29,¿Cuánto ha costado el CO2 en el compartimento TheAutomators desde que empezó la temporada hasta hoy? Responde en €/m2.
+costo_07,costo_07_p09,typo,,¿Cuánto costó el CO2 en el compartimento TheAutomators durante toda la temporda (del 2019-12-16 al 2020-05-29)? Responde en €/m2.
+costo_07,costo_07_p10,mixta,2020-05-29,"Esta temporada, ¿cuánto dinero se ha ido en CO2 en el comp. TheAutomators? (€/m2)"
+costo_08,costo_08_p01,sinonimo,,¿Cuánto se gastó en mano de obra en el compartimento Digilog en abril de 2020? Responde en €/m2.
+costo_08,costo_08_p02,sinonimo,,¿A cuánto ascendió el costo del trabajo (mano de obra) en el compartimento Digilog durante abril de 2020? Indícalo en €/m2.
+costo_08,costo_08_p03,fecha_formato,,¿Cuánto costó la mano de obra en el compartimento Digilog durante 2020-04? Responde en €/m2.
+costo_08,costo_08_p04,fecha_formato,,¿Cuánto costó la mano de obra en el compartimento Digilog del 01/04/2020 al 30/04/2020? Responde en €/m2.
+costo_08,costo_08_p05,orden,,"Durante el mes de abril de 2020, ¿cuánto costó la mano de obra en el compartimento Digilog? Responde en €/m2."
+costo_08,costo_08_p06,orden,,"¿Cuánto costó, en €/m2, durante el mes de abril de 2020 la mano de obra en el compartimento Digilog?"
+costo_08,costo_08_p07,abreviatura,,"Costo MO comp. Digilog abr. 2020, €/m2?"
+costo_08,costo_08_p08,fecha_relativa,2020-04-30,¿Cuánto costó la mano de obra en el compartimento Digilog en el último mes? Responde en €/m2.
+costo_08,costo_08_p09,typo,,¿Cuánto costó la mano de obra en el comaprtimento Digilog durante el mes de abril de 2020? Responde en €/m2.
+costo_08,costo_08_p10,mixta,,"En Digilog, cuanto costo la mano de obra del 1 al 30 de abril de 2020, en €/m2?"
+produccion_01,produccion_01_p01,sinonimo,,¿Cuántos kg/m2 de tomate de clase A se recolectaron en el compartimento Reference en la semana del 2020-03-16 al 2020-03-22?
+produccion_01,produccion_01_p02,sinonimo,,"¿Cuál fue la producción de tomate clase A, en kg/m2, del compartimento Reference a lo largo de la semana del 2020-03-16 al 2020-03-22?"
+produccion_01,produccion_01_p03,fecha_formato,,¿Cuántos kg/m2 de tomate clase A se cosecharon en el compartimento Reference durante la semana del 16 al 22 de marzo de 2020?
+produccion_01,produccion_01_p04,fecha_formato,,¿Cuántos kg/m2 de tomate clase A se cosecharon en el compartimento Reference durante la semana del 16/03/2020 al 22/03/2020?
+produccion_01,produccion_01_p05,orden,,"En el compartimento Reference, durante la semana del 2020-03-16 al 2020-03-22, ¿cuántos kg/m2 de tomate clase A se cosecharon?"
+produccion_01,produccion_01_p06,orden,,"Durante la semana del 2020-03-16 al 2020-03-22, ¿cuántos kg/m2 se cosecharon de tomate clase A en el compartimento Reference?"
+produccion_01,produccion_01_p07,abreviatura,,"Kg/m2 de tomate cl. A cosechados, comp. Reference, sem. 2020-03-16 a 2020-03-22?"
+produccion_01,produccion_01_p08,fecha_relativa,2020-03-27,¿Cuántos kg/m2 de tomate clase A se cosecharon en el compartimento Reference la semana pasada?
+produccion_01,produccion_01_p09,typo,,¿Cuántos kg/m2 de tomate clase A se cosecahron en el compartimento Reference durante la semana del 2020-03-16 al 2020-03-22?
+produccion_01,produccion_01_p10,mixta,,"Semana 2020-W12 en Reference: ¿cuánto tomate de clase A se levantó, en kg/m2?"
+produccion_02,produccion_02_p01,sinonimo,,¿Cuántos kg/m2 de tomate clase A se obtuvieron de cosecha en el compartimento AICU en mayo de 2020?
+produccion_02,produccion_02_p02,sinonimo,,"¿Qué cantidad de tomate de clase A, en kg/m2, se recolectó en el compartimento AICU a lo largo de mayo de 2020?"
+produccion_02,produccion_02_p03,fecha_formato,,¿Cuántos kg/m2 de tomate clase A se cosecharon en el compartimento AICU durante el mes 2020-05?
+produccion_02,produccion_02_p04,fecha_formato,,¿Cuántos kg/m2 de tomate clase A se cosecharon en el compartimento AICU en el mes 05/2020?
+produccion_02,produccion_02_p05,orden,,"Durante el mes de mayo de 2020, en el compartimento AICU, ¿cuántos kg/m2 de tomate clase A se cosecharon?"
+produccion_02,produccion_02_p06,orden,,"De tomate clase A, ¿cuántos kg/m2 se cosecharon en el compartimento AICU durante el mes de mayo de 2020?"
+produccion_02,produccion_02_p07,abreviatura,,"Prod. tomate cl. A (kg/m2), comp. AICU, may. 2020?"
+produccion_02,produccion_02_p08,fecha_relativa,2020-05-29,¿Cuántos kg/m2 de tomate clase A se han cosechado en el compartimento AICU este mes?
+produccion_02,produccion_02_p09,typo,,¿Cuántos kg/m2 de tomste clase A se cosecharon en el compartimento AICU durante el mes de mayo de 2020?
+produccion_02,produccion_02_p10,mixta,,"AICU, mayo de 2020 (01/05/2020 a 29/05/2020): kg/m2 recolectados de tomate clase A?"
+produccion_03,produccion_03_p01,sinonimo,,"¿Cuál fue la cosecha total de tomate, sumando clase A y clase B, en kg/m2, del compartimento Automatoes en marzo de 2020?"
+produccion_03,produccion_03_p02,sinonimo,,"¿Cuántos kg/m2 de tomate se recolectaron en total, juntando las clases A y B, en el compartimento Automatoes a lo largo de marzo de 2020?"
+produccion_03,produccion_03_p03,fecha_formato,,¿Cuántos kg/m2 de tomate en total (clase A más clase B) se cosecharon en el compartimento Automatoes durante el mes 03/2020?
+produccion_03,produccion_03_p04,fecha_formato,,¿Cuántos kg/m2 de tomate en total (clase A más clase B) se cosecharon en el compartimento Automatoes del 2020-03-01 al 2020-03-31?
+produccion_03,produccion_03_p05,orden,,"En el compartimento Automatoes, ¿cuántos kg/m2 de tomate en total (clase A más clase B) se cosecharon durante el mes de marzo de 2020?"
+produccion_03,produccion_03_p06,orden,,"Durante el mes de marzo de 2020 se cosecharon en el compartimento Automatoes, en total (clase A más clase B), ¿cuántos kg/m2 de tomate?"
+produccion_03,produccion_03_p07,abreviatura,,"Cosecha total tomate (cl. A + cl. B) en kg/m2, comp. Automatoes, mar. 2020?"
+produccion_03,produccion_03_p08,fecha_relativa,2020-04-02,¿Cuántos kg/m2 de tomate en total (clase A más clase B) se cosecharon en el compartimento Automatoes el mes pasado?
+produccion_03,produccion_03_p09,typo,,¿Cuántos kg/m2 de tomate en toal (clase A más clase B) se cosecharon en el compartimento Automatoes durante el mes de marzo de 2020?
+produccion_03,produccion_03_p10,mixta,2020-03-31,"Prod. total de tomate (A+B) en Automatoes durante los últimos 31 días, en kg/m2?"
+produccion_04,produccion_04_p01,sinonimo,,¿Cuántos kg/m2 de tomate de clase B se recolectaron en el compartimento Automatoes en la temporada completa (del 2019-12-16 al 2020-05-29)?
+produccion_04,produccion_04_p02,sinonimo,,"¿A cuánto llegó la producción de tomate clase B, en kg/m2, del compartimento Automatoes en todo el ciclo de cultivo (del 2019-12-16 al 2020-05-29)?"
+produccion_04,produccion_04_p03,fecha_formato,,¿Cuántos kg/m2 de tomate clase B se cosecharon en el compartimento Automatoes durante toda la temporada (del 16 de diciembre de 2019 al 29 de mayo de 2020)?
+produccion_04,produccion_04_p04,fecha_formato,,¿Cuántos kg/m2 de tomate clase B se cosecharon en el compartimento Automatoes durante toda la temporada (del 16/12/2019 al 29/05/2020)?
+produccion_04,produccion_04_p05,orden,,"Durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿cuántos kg/m2 de tomate clase B se cosecharon en el compartimento Automatoes?"
+produccion_04,produccion_04_p06,orden,,"En el compartimento Automatoes se cosecharon, durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿cuántos kg/m2 de tomate clase B?"
+produccion_04,produccion_04_p07,abreviatura,,"Tomate cl. B cosechado en comp. Automatoes, toda la temporada (2019-12-16 a 2020-05-29), kg/m2?"
+produccion_04,produccion_04_p08,fecha_relativa,2020-05-29,¿Cuántos kg/m2 de tomate clase B se han cosechado en el compartimento Automatoes en lo que va de la temporada?
+produccion_04,produccion_04_p09,typo,,¿Cuántos kg/m2 de tomate clase B se cosecharon en el compartimento Automatoes durante tdoa la temporada (del 2019-12-16 al 2020-05-29)?
+produccion_04,produccion_04_p10,mixta,,"Desde el 16 de diciembre de 2019 hasta el 29 de mayo de 2020, ¿qué producción de tomate clase B (kg/m2) dio Automatoes?"
+produccion_05,produccion_05_p01,sinonimo,,¿Cuánto se ingresó por la venta de tomate en el compartimento Digilog en abril de 2020? Dalo en €/m2.
+produccion_05,produccion_05_p02,sinonimo,,¿A cuánto ascendieron los ingresos por vender tomate del compartimento Digilog a lo largo de abril de 2020? En euros por m2.
+produccion_05,produccion_05_p03,fecha_formato,,¿Cuál fue el ingreso por venta de tomate del compartimento Digilog durante el mes 2020-04? Responde en €/m2.
+produccion_05,produccion_05_p04,fecha_formato,,¿Cuál fue el ingreso por venta de tomate del compartimento Digilog del 1 al 30 de abril de 2020? Responde en €/m2.
+produccion_05,produccion_05_p05,orden,,"Durante el mes de abril de 2020, ¿cuál fue el ingreso por venta de tomate del compartimento Digilog? Responde en €/m2."
+produccion_05,produccion_05_p06,orden,,"Del compartimento Digilog, ¿cuál fue durante el mes de abril de 2020 el ingreso por venta de tomate? Responde en €/m2."
+produccion_05,produccion_05_p07,abreviatura,,"Ingreso x venta de tomate, comp. Digilog, abr. 2020 (€/m2)?"
+produccion_05,produccion_05_p08,fecha_relativa,2020-05-20,¿Cuál fue el ingreso por venta de tomate del compartimento Digilog el mes pasado? Responde en €/m2.
+produccion_05,produccion_05_p09,typo,,¿Cuál fue el ingrseo por venta de tomate del compartimento Digilog durante el mes de abril de 2020? Responde en €/m2.
+produccion_05,produccion_05_p10,mixta,,¿Cuánto entró por ventas de tomate en Digilog en 04/2020? €/m2
+produccion_06,produccion_06_p01,sinonimo,,¿Cuánto dinero entró por la venta de tomate en el compartimento IUACAAS en la temporada completa (del 2019-12-16 al 2020-05-29)? En €/m2.
+produccion_06,produccion_06_p02,sinonimo,,¿Cuáles fueron los ingresos obtenidos por vender el tomate del compartimento IUACAAS a lo largo de toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en €/m2.
+produccion_06,produccion_06_p03,fecha_formato,,¿Cuál fue el ingreso por venta de tomate del compartimento IUACAAS durante toda la temporada (del 16/12/2019 al 29/05/2020)? Responde en €/m2.
+produccion_06,produccion_06_p04,fecha_formato,,¿Cuál fue el ingreso por venta de tomate del compartimento IUACAAS durante toda la temporada (de diciembre 16 de 2019 a mayo 29 de 2020)? Responde en €/m2.
+produccion_06,produccion_06_p05,orden,,"Durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿cuál fue el ingreso por venta de tomate del compartimento IUACAAS? Responde en €/m2."
+produccion_06,produccion_06_p06,orden,,Responde en €/m2: ¿el ingreso por venta de tomate del compartimento IUACAAS cuál fue durante toda la temporada (del 2019-12-16 al 2020-05-29)?
+produccion_06,produccion_06_p07,abreviatura,,"Ingreso venta tomate, comp. IUACAAS, temporada completa (2019-12-16 al 2020-05-29), en €/m2."
+produccion_06,produccion_06_p08,fecha_relativa,2020-05-29,¿Cuál es el ingreso por venta de tomate que lleva el compartimento IUACAAS en esta temporada hasta hoy? Responde en €/m2.
+produccion_06,produccion_06_p09,typo,,¿Cuál fue el ingreso por vneta de tomate del compartimento IUACAAS durante toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en €/m2.
+produccion_06,produccion_06_p10,mixta,2020-05-29,"IUACAAS: ingresos por la venta del tomate en lo que va de la temporada, en €/m2?"
+produccion_07,produccion_07_p01,sinonimo,,¿Cuál fue la utilidad neta del compartimento Reference en la temporada completa (del 2019-12-16 al 2020-05-29)? Dímela en €/m2.
+produccion_07,produccion_07_p02,sinonimo,,¿Qué beneficio neto dejó el compartimento Reference a lo largo de toda la temporada (del 2019-12-16 al 2020-05-29)? En €/m2.
+produccion_07,produccion_07_p03,fecha_formato,,¿Cuál fue la ganancia neta del compartimento Reference durante toda la temporada (del 16 de diciembre de 2019 al 29 de mayo de 2020)? Responde en €/m2.
+produccion_07,produccion_07_p04,fecha_formato,,¿Cuál fue la ganancia neta del compartimento Reference durante toda la temporada (del 16.12.2019 al 29.05.2020)? Responde en €/m2.
+produccion_07,produccion_07_p05,orden,,"Durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿cuál fue la ganancia neta del compartimento Reference? Responde en €/m2."
+produccion_07,produccion_07_p06,orden,,"Del compartimento Reference, la ganancia neta durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿cuál fue? Responde en €/m2."
+produccion_07,produccion_07_p07,abreviatura,,"Gan. neta comp. Reference, toda la temporada (2019-12-16 a 2020-05-29), €/m2?"
+produccion_07,produccion_07_p08,fecha_relativa,2020-05-29,¿Cuál es la ganancia neta del compartimento Reference en lo que va de la temporada? Responde en €/m2.
+produccion_07,produccion_07_p09,typo,,¿Cuál fue la gananacia neta del compartimento Reference durante toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en €/m2.
+produccion_07,produccion_07_p10,mixta,2020-05-29,"¿Cuánto lleva de utilidad neta Reference desde el inicio de la temporada hasta hoy, en €/m2?"
+produccion_08,produccion_08_p01,sinonimo,,¿Cuánto se obtuvo por la venta de tomate en el compartimento AICU en la semana del 2020-05-11 al 2020-05-17? En €/m2.
+produccion_08,produccion_08_p02,sinonimo,,¿Qué ingresos generó la venta de tomate del compartimento AICU a lo largo de la semana del 2020-05-11 al 2020-05-17? Responde en €/m2.
+produccion_08,produccion_08_p03,fecha_formato,,¿Cuál fue el ingreso por venta de tomate del compartimento AICU durante la semana del 11 al 17 de mayo de 2020? Responde en €/m2.
+produccion_08,produccion_08_p04,fecha_formato,,¿Cuál fue el ingreso por venta de tomate del compartimento AICU durante la semana del lunes 11/05/2020 al domingo 17/05/2020? Responde en €/m2.
+produccion_08,produccion_08_p05,orden,,"Durante la semana del 2020-05-11 al 2020-05-17, ¿cuál fue el ingreso por venta de tomate del compartimento AICU? Responde en €/m2."
+produccion_08,produccion_08_p06,orden,,"El ingreso por venta de tomate del compartimento AICU durante la semana del 2020-05-11 al 2020-05-17, ¿cuál fue? Responde en €/m2."
+produccion_08,produccion_08_p07,abreviatura,,"Ingreso venta de tomate, comp. AICU, sem. 2020-05-11 a 2020-05-17, €/m2?"
+produccion_08,produccion_08_p08,fecha_relativa,2020-05-17,¿Cuál fue el ingreso por venta de tomate del compartimento AICU en los últimos 7 días? Responde en €/m2.
+produccion_08,produccion_08_p09,typo,,¿Cuál fue el ingreso por venta de tomate del compartimento AICU durante la semaan del 2020-05-11 al 2020-05-17? Responde en €/m2.
+produccion_08,produccion_08_p10,mixta,2020-05-19,AICU la semana pasada: ¿cuánto ingresó por vender tomate? (€/m2)
+eficiencia_01,eficiencia_01_p01,sinonimo,,¿Cuántos kg de tomate (sumando clase A y clase B) se produjeron por cada MJ de energía de calefacción en el compartimento Digilog en mayo de 2020? Dalo en kg/MJ.
+eficiencia_01,eficiencia_01_p02,sinonimo,,¿Qué rendimiento de tomate total (clases A y B) por MJ de calor de calefacción consumido tuvo el compartimento Digilog a lo largo de mayo de 2020? En kg/MJ.
+eficiencia_01,eficiencia_01_p03,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción en el compartimento Digilog durante 2020-05? Responde en kg/MJ.
+eficiencia_01,eficiencia_01_p04,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción en el compartimento Digilog del 1 al 29 de mayo de 2020? Responde en kg/MJ.
+eficiencia_01,eficiencia_01_p05,orden,,"En el compartimento Digilog, durante el mes de mayo de 2020, ¿cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción? Responde en kg/MJ."
+eficiencia_01,eficiencia_01_p06,orden,,"Por cada MJ de calefacción, ¿cuántos kg de tomate (clase A más clase B) se cosecharon durante el mes de mayo de 2020 en el compartimento Digilog? Responde en kg/MJ."
+eficiencia_01,eficiencia_01_p07,abreviatura,,"Kg de tomate (cl. A + cl. B) por MJ de calef., comp. Digilog, may. 2020? (kg/MJ)"
+eficiencia_01,eficiencia_01_p08,fecha_relativa,2020-05-29,¿Cuántos kg de tomate (clase A más clase B) se han cosechado por cada MJ de calefacción en el compartimento Digilog en lo que va del mes? Responde en kg/MJ.
+eficiencia_01,eficiencia_01_p09,typo,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefaccion en el compartimento Digilog durnate el mes de mayo de 2020? Responde en kg/MJ.
+eficiencia_01,eficiencia_01_p10,mixta,,"Digilog, 05/2020: kg de tomate total (A+B) por MJ de calef.?"
+eficiencia_02,eficiencia_02_p01,sinonimo,,¿Cuántos kg de tomate (entre clase A y clase B) se recolectaron por cada kWh de electricidad usada en iluminación en el compartimento IUACAAS en abril de 2020? En kg/kWh.
+eficiencia_02,eficiencia_02_p02,sinonimo,,¿Cuál fue la producción total de tomate (A más B) por kWh de energía eléctrica de las lámparas en el compartimento IUACAAS a lo largo de abril de 2020? Responde en kg/kWh.
+eficiencia_02,eficiencia_02_p03,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento IUACAAS durante el mes 04/2020? Responde en kg/kWh.
+eficiencia_02,eficiencia_02_p04,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento IUACAAS del 01/04/2020 al 30/04/2020? Responde en kg/kWh.
+eficiencia_02,eficiencia_02_p05,orden,,"Durante el mes de abril de 2020, ¿cuántos kg de tomate (clase A más clase B) se cosecharon en el compartimento IUACAAS por cada kWh de electricidad de iluminación? Responde en kg/kWh."
+eficiencia_02,eficiencia_02_p06,orden,,"Responde en kg/kWh: en el compartimento IUACAAS, por cada kWh de electricidad de iluminación, ¿cuántos kg de tomate (clase A más clase B) se cosecharon durante el mes de abril de 2020?"
+eficiencia_02,eficiencia_02_p07,abreviatura,,"Kg tomate (cl. A + B) por kWh de elec. de ilum., comp. IUACAAS, abr. 2020, en kg/kWh."
+eficiencia_02,eficiencia_02_p08,fecha_relativa,2020-05-11,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento IUACAAS el mes pasado? Responde en kg/kWh.
+eficiencia_02,eficiencia_02_p09,typo,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminacón en el compartimento IUACAAS durante el mes de abril de 2020? Responde en kg/kWh.
+eficiencia_02,eficiencia_02_p10,mixta,2020-04-30,"En el último mes, ¿cuántos kg de tomate (A más B) rindió cada kWh de electricidad de iluminación en IUACAAS?"
+eficiencia_03,eficiencia_03_p01,sinonimo,,¿Cuántos kg de tomate (clase A y clase B juntas) se obtuvieron por cada MJ de calefacción en el compartimento Reference en la temporada completa (del 2019-12-16 al 2020-05-29)? En kg/MJ.
+eficiencia_03,eficiencia_03_p02,sinonimo,,¿Qué cantidad de tomate total (clase A más clase B) se produjo por megajoule de calefacción en el compartimento Reference a lo largo de toda la temporada (del 2019-12-16 al 2020-05-29)? Exprésalo en kg/MJ.
+eficiencia_03,eficiencia_03_p03,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción en el compartimento Reference durante toda la temporada (del 16 de diciembre de 2019 al 29 de mayo de 2020)? Responde en kg/MJ.
+eficiencia_03,eficiencia_03_p04,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción en el compartimento Reference durante toda la temporada (16/12/2019 a 29/05/2020)? Responde en kg/MJ.
+eficiencia_03,eficiencia_03_p05,orden,,"Durante toda la temporada (del 2019-12-16 al 2020-05-29), en el compartimento Reference, ¿cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción? Responde en kg/MJ."
+eficiencia_03,eficiencia_03_p06,orden,,"En kg/MJ, ¿cuántos kg de tomate (clase A más clase B) por cada MJ de calefacción se cosecharon en el compartimento Reference durante toda la temporada (del 2019-12-16 al 2020-05-29)?"
+eficiencia_03,eficiencia_03_p07,abreviatura,,"Kg de tomate (cl. A + cl. B) por MJ de calef. en comp. Reference, temporada completa (2019-12-16 a 2020-05-29)?"
+eficiencia_03,eficiencia_03_p08,fecha_relativa,2020-05-29,¿Cuántos kg de tomate (clase A más clase B) se han cosechado por cada MJ de calefacción en el compartimento Reference en esta temporada? Responde en kg/MJ.
+eficiencia_03,eficiencia_03_p09,typo,,¿Cuántos kg de tomate (clase A más clase B) se cosecharno por cada MJ de calefacción en el compartimento Reference durante toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en kg/MJ.
+eficiencia_03,eficiencia_03_p10,mixta,,"Reference, del 16/12/2019 al 29/05/2020: rendimiento de tomate (A+B) por MJ de calef., en kg/MJ?"
+eficiencia_04,eficiencia_04_p01,sinonimo,,¿Cuántos kg de tomate (clase A más clase B) se produjeron por cada kWh de electricidad consumida en iluminación en el compartimento AICU en la temporada entera (del 2019-12-16 al 2020-05-29)? En kg/kWh.
+eficiencia_04,eficiencia_04_p02,sinonimo,,¿Cuál fue el rendimiento de tomate (A y B sumadas) por kWh de energía eléctrica de iluminación del compartimento AICU a lo largo de todo el ciclo (del 2019-12-16 al 2020-05-29)? En kg/kWh.
+eficiencia_04,eficiencia_04_p03,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento AICU durante toda la temporada (del 16-12-2019 al 29-05-2020)? Responde en kg/kWh.
+eficiencia_04,eficiencia_04_p04,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento AICU durante toda la temporada (entre el 16 de diciembre de 2019 y el 29 de mayo de 2020)? Responde en kg/kWh.
+eficiencia_04,eficiencia_04_p05,orden,,"En el compartimento AICU, ¿cuántos kg de tomate (clase A más clase B) se cosecharon durante toda la temporada (del 2019-12-16 al 2020-05-29) por cada kWh de electricidad de iluminación? Responde en kg/kWh."
+eficiencia_04,eficiencia_04_p06,orden,,"Por cada kWh de electricidad de iluminación, durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿cuántos kg de tomate (clase A más clase B) se cosecharon en el compartimento AICU? Responde en kg/kWh."
+eficiencia_04,eficiencia_04_p07,abreviatura,,"Comp. AICU, toda la temporada (2019-12-16 al 2020-05-29): kg de tomate (cl. A + cl. B) por kWh de elec. de ilum.?"
+eficiencia_04,eficiencia_04_p08,fecha_relativa,2020-05-29,"¿Cuántos kg de tomate (clase A más clase B) se han cosechado hasta hoy, en toda la temporada, por cada kWh de electricidad de iluminación en el compartimento AICU? Responde en kg/kWh."
+eficiencia_04,eficiencia_04_p09,typo,,¿Cuántos kg de tomate (clase A más clase B) se cosecahron por cada kWh de eletricidad de iluminación en el compartimento AICU durante toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en kg/kWh.
+eficiencia_04,eficiencia_04_p10,mixta,2020-05-29,Kg de tomate (A+B) por kWh de elec. de ilum. en AICU en lo que va de la temporada?
+eficiencia_05,eficiencia_05_p01,sinonimo,,¿Cuántos kg de tomate (clase A más clase B) se recolectaron por cada MJ gastado en calefacción en el compartimento Automatoes en mayo de 2020? En kg/MJ.
+eficiencia_05,eficiencia_05_p02,sinonimo,,¿Cuánta cosecha total de tomate (clase A + clase B) se logró por MJ de calor de calefacción en el compartimento Automatoes a lo largo de mayo de 2020? Dalo en kg/MJ.
+eficiencia_05,eficiencia_05_p03,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción en el compartimento Automatoes durante el mes 05/2020? Responde en kg/MJ.
+eficiencia_05,eficiencia_05_p04,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción en el compartimento Automatoes del 2020-05-01 al 2020-05-29? Responde en kg/MJ.
+eficiencia_05,eficiencia_05_p05,orden,,"Durante el mes de mayo de 2020, ¿cuántos kg de tomate (clase A más clase B) se cosecharon en el compartimento Automatoes por cada MJ de calefacción? Responde en kg/MJ."
+eficiencia_05,eficiencia_05_p06,orden,,"En el compartimento Automatoes, por cada MJ de calefacción, ¿cuántos kg de tomate (clase A más clase B) se cosecharon durante el mes de mayo de 2020? Responde en kg/MJ."
+eficiencia_05,eficiencia_05_p07,abreviatura,,"Kg de tomate (cl. A + cl. B) / MJ de calef., comp. Automatoes, may. 2020?"
+eficiencia_05,eficiencia_05_p08,fecha_relativa,2020-05-29,¿Cuántos kg de tomate (clase A más clase B) se han cosechado por cada MJ de calefacción en el compartimento Automatoes desde el primero del mes hasta hoy? Responde en kg/MJ.
+eficiencia_05,eficiencia_05_p09,typo,,¿Cuántos kg de tomtae (clase A más clase B) se cosecharon por cada MJ de calefación en el compartimento Automatoes durante el mes de mayo de 2020? Responde en kg/MJ.
+eficiencia_05,eficiencia_05_p10,mixta,,"Del 1 al 29 de mayo de 2020 en Automatoes, ¿cuántos kg de tomate (A más B) salieron por cada MJ de calefacción?"
+eficiencia_06,eficiencia_06_p01,sinonimo,,¿Cuántos kg de tomate (clase A más clase B) se produjeron por cada kWh de electricidad destinada a iluminación en el compartimento TheAutomators en marzo de 2020? En kg/kWh.
+eficiencia_06,eficiencia_06_p02,sinonimo,,¿Qué tanto tomate (clases A y B en conjunto) se cosechó por kWh de energía eléctrica de las lámparas en el compartimento TheAutomators a lo largo de marzo de 2020? Dame kg/kWh.
+eficiencia_06,eficiencia_06_p03,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento TheAutomators durante 2020-03? Responde en kg/kWh.
+eficiencia_06,eficiencia_06_p04,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento TheAutomators del 01/03/2020 al 31/03/2020? Responde en kg/kWh.
+eficiencia_06,eficiencia_06_p05,orden,,"En el compartimento TheAutomators, durante el mes de marzo de 2020, ¿cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación? Responde en kg/kWh."
+eficiencia_06,eficiencia_06_p06,orden,,¿Por cada kWh de electricidad de iluminación cuántos kg de tomate (clase A más clase B) se cosecharon durante el mes de marzo de 2020 en el compartimento TheAutomators? Responde en kg/kWh.
+eficiencia_06,eficiencia_06_p07,abreviatura,,"Kg tomate (cl. A + cl. B) por kWh elec. ilum., comp. TheAutomators, mar. 2020 (kg/kWh)?"
+eficiencia_06,eficiencia_06_p08,fecha_relativa,2020-04-23,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento TheAutomators durante el mes pasado? Responde en kg/kWh.
+eficiencia_06,eficiencia_06_p09,typo,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento TheAutomators durante el mes de mazro de 2020? Responde en kg/kWh.
+eficiencia_06,eficiencia_06_p10,mixta,,TheAutomators en marzo de 2020: cuantos kg de tomate (A más B) dio cada kWh de electricidad de las lamparas?
+eficiencia_07,eficiencia_07_p01,sinonimo,,¿Cuántos kg de tomate (clase A más clase B) se produjeron por cada MJ de energía térmica de calefacción en el compartimento Digilog en toda la temporada (del 2019-12-16 al 2020-05-29)? En kg/MJ.
+eficiencia_07,eficiencia_07_p02,sinonimo,,"¿Cuál fue la eficiencia de la calefacción, en kg de tomate total (clase A más clase B) por MJ, del compartimento Digilog a lo largo de la temporada completa (del 2019-12-16 al 2020-05-29)?"
+eficiencia_07,eficiencia_07_p03,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción en el compartimento Digilog durante toda la temporada (del 16/12/2019 al 29/05/2020)? Responde en kg/MJ.
+eficiencia_07,eficiencia_07_p04,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción en el compartimento Digilog durante toda la temporada (del lunes 16 de diciembre de 2019 al viernes 29 de mayo de 2020)? Responde en kg/MJ.
+eficiencia_07,eficiencia_07_p05,orden,,"Durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción en el compartimento Digilog? Responde en kg/MJ."
+eficiencia_07,eficiencia_07_p06,orden,,"En el compartimento Digilog, ¿cuántos kg de tomate (clase A más clase B) por cada MJ de calefacción se cosecharon durante toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en kg/MJ."
+eficiencia_07,eficiencia_07_p07,abreviatura,,"Kg de tomate (cl. A + cl. B) por MJ calef., comp. Digilog, toda la temporada (2019-12-16 / 2020-05-29), kg/MJ."
+eficiencia_07,eficiencia_07_p08,fecha_relativa,2020-05-29,¿Cuántos kg de tomate (clase A más clase B) se han cosechado por cada MJ de calefacción en el compartimento Digilog desde el inicio de la temporada hasta hoy? Responde en kg/MJ.
+eficiencia_07,eficiencia_07_p09,typo,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada MJ de calefacción en el compartimento Digilog duarnte toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en kg/MJ.
+eficiencia_07,eficiencia_07_p10,mixta,2020-05-29,"Esta temporada en Digilog, ¿cuánto tomate (A más B) llevamos por cada MJ de calefacción? En kg/MJ."
+eficiencia_08,eficiencia_08_p01,sinonimo,,¿Cuántos kg de tomate (clase A más clase B) se obtuvieron por cada kWh de electricidad empleada en iluminación en el compartimento IUACAAS en la temporada completa (del 2019-12-16 al 2020-05-29)? En kg/kWh.
+eficiencia_08,eficiencia_08_p02,sinonimo,,¿Qué producción de tomate (suma de clase A y clase B) por kWh de electricidad de las lámparas tuvo el compartimento IUACAAS a lo largo de toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en kg/kWh.
+eficiencia_08,eficiencia_08_p03,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento IUACAAS durante toda la temporada (del 16 de diciembre de 2019 al 29 de mayo de 2020)? Responde en kg/kWh.
+eficiencia_08,eficiencia_08_p04,fecha_formato,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación en el compartimento IUACAAS durante toda la temporada (del 16/12/2019 al 29/05/2020)? Responde en kg/kWh.
+eficiencia_08,eficiencia_08_p05,orden,,"Durante toda la temporada (del 2019-12-16 al 2020-05-29), en el compartimento IUACAAS, ¿cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricidad de iluminación? Responde en kg/kWh."
+eficiencia_08,eficiencia_08_p06,orden,,Kg de tomate (clase A más clase B) por cada kWh de electricidad de iluminación: ¿cuántos se cosecharon en el compartimento IUACAAS durante toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en kg/kWh.
+eficiencia_08,eficiencia_08_p07,abreviatura,,"Comp. IUACAAS: kg tomate (cl. A + cl. B) por kWh de elec. de ilum., temporada completa (2019-12-16 a 2020-05-29)."
+eficiencia_08,eficiencia_08_p08,fecha_relativa,2020-05-29,¿Cuántos kg de tomate (clase A más clase B) se han cosechado por cada kWh de electricidad de iluminación en el compartimento IUACAAS en lo que va de la temporada? Responde en kg/kWh.
+eficiencia_08,eficiencia_08_p09,typo,,¿Cuántos kg de tomate (clase A más clase B) se cosecharon por cada kWh de electricdad de iluminación en el compartimento IUACAAS durante toda la temporada (del 2019-12-16 al 2020-05-29)? Responde en kg/kWh.
+eficiencia_08,eficiencia_08_p10,mixta,,"IUACAAS, toda la temporada (16 dic. 2019 a 29 may. 2020): kg de tomate A+B por kWh de electricidad de iluminación?"
+horas_rango_01,horas_rango_01_p01,sinonimo,,¿Cuántas horas pasó la temperatura del aire fuera del intervalo de 17 a 27 °C en el compartimento Reference el día 2020-03-18?
+horas_rango_01,horas_rango_01_p02,sinonimo,,¿Durante cuántas horas la temperatura del aire no se mantuvo entre 17 y 27 °C en el compartimento Reference el 2020-03-18?
+horas_rango_01,horas_rango_01_p03,fecha_formato,,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento Reference el día 18 de marzo de 2020?
+horas_rango_01,horas_rango_01_p04,fecha_formato,,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento Reference el día 18/03/2020?
+horas_rango_01,horas_rango_01_p05,orden,,"El día 2020-03-18, en el compartimento Reference, ¿cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C?"
+horas_rango_01,horas_rango_01_p06,orden,,"En el compartimento Reference, ¿cuántas horas estuvo fuera del rango de 17 a 27 °C la temperatura del aire el día 2020-03-18?"
+horas_rango_01,horas_rango_01_p07,abreviatura,,"¿Cuántas h estuvo la T del aire fuera de 17-27 °C, comp. Reference, 2020-03-18?"
+horas_rango_01,horas_rango_01_p08,fecha_relativa,2020-03-19,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento Reference ayer?
+horas_rango_01,horas_rango_01_p09,typo,,¿Cuántas horas estuvo la temepratura del aire fuera del rango de 17 a 27 °C en el compartimento Reference el día 2020-03-18?
+horas_rango_01,horas_rango_01_p10,mixta,,"Miércoles 18 de marzo de 2020, Reference: ¿cuántas horas estuvo la temperatura del aire por debajo de 17 °C o por encima de 27 °C?"
+horas_rango_02,horas_rango_02_p01,sinonimo,,"¿Cuánto tiempo, en horas, estuvo la humedad relativa del aire fuera de la franja de 60 a 90 % en el compartimento Digilog el día 2020-01-11?"
+horas_rango_02,horas_rango_02_p02,sinonimo,,¿Cuántas horas se salió la humedad relativa del aire del rango de 60 a 90 % en el compartimento Digilog el 2020-01-11?
+horas_rango_02,horas_rango_02_p03,fecha_formato,,¿Cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento Digilog el día 11 de enero de 2020?
+horas_rango_02,horas_rango_02_p04,fecha_formato,,¿Cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento Digilog el sábado 11/01/2020?
+horas_rango_02,horas_rango_02_p05,orden,,"En el compartimento Digilog, el día 2020-01-11, ¿cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 %?"
+horas_rango_02,horas_rango_02_p06,orden,,"Fuera del rango de 60 a 90 %, ¿cuántas horas estuvo la humedad relativa del aire en el compartimento Digilog el día 2020-01-11?"
+horas_rango_02,horas_rango_02_p07,abreviatura,,"Hrs con HR del aire fuera de 60-90 %, comp. Digilog, 2020-01-11?"
+horas_rango_02,horas_rango_02_p08,fecha_relativa,2020-01-11,¿Cuántas horas ha estado hoy la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento Digilog?
+horas_rango_02,horas_rango_02_p09,typo,,¿Cuántas horas estuvo la humedad realtiva del aire fuera del rango de 60 a 90 % en el compartimento Digilog el día 2020-01-11?
+horas_rango_02,horas_rango_02_p10,mixta,2020-01-13,"Anteayer en Digilog, ¿cuántas h estuvo la HR del aire fuera de 60-90 %?"
+horas_rango_03,horas_rango_03_p01,sinonimo,,¿Cuántas horas permaneció la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento IUACAAS el día 2020-03-09?
+horas_rango_03,horas_rango_03_p02,sinonimo,,¿Cuántas horas estuvo la temperatura ambiente por debajo de 17 °C o por arriba de 27 °C en el compartimento IUACAAS el 2020-03-09?
+horas_rango_03,horas_rango_03_p03,fecha_formato,,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento IUACAAS el día 9 de marzo de 2020?
+horas_rango_03,horas_rango_03_p04,fecha_formato,,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento IUACAAS el día 09/03/2020?
+horas_rango_03,horas_rango_03_p05,orden,,"El día 2020-03-09, ¿cuántas horas estuvo la temperatura del aire en el compartimento IUACAAS fuera del rango de 17 a 27 °C?"
+horas_rango_03,horas_rango_03_p06,orden,,"¿En el compartimento IUACAAS, el día 2020-03-09, la temperatura del aire cuántas horas estuvo fuera del rango de 17 a 27 °C?"
+horas_rango_03,horas_rango_03_p07,abreviatura,,"T aire fuera de rango 17-27 °C, comp. IUACAAS, día 2020-03-09: ¿cuántas h?"
+horas_rango_03,horas_rango_03_p08,fecha_relativa,2020-03-11,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento IUACAAS anteayer?
+horas_rango_03,horas_rango_03_p09,typo,,¿Cuántas hroas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento IUACAAS el día 2020-03-09?
+horas_rango_03,horas_rango_03_p10,mixta,,"El 9 de marzo de 2020, cuantas horas estuvo la temperatura del aire de IUACAAS fuera del rango 17 a 27 °C?"
+horas_rango_04,horas_rango_04_p01,sinonimo,,¿Cuántas horas la humedad relativa del aire quedó fuera del rango de 60 a 90 % en el compartimento IUACAAS el día 2020-01-08?
+horas_rango_04,horas_rango_04_p02,sinonimo,,¿Por cuántas horas la humedad relativa del aire no estuvo entre 60 y 90 % en el compartimento IUACAAS el 2020-01-08?
+horas_rango_04,horas_rango_04_p03,fecha_formato,,¿Cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento IUACAAS el día 8 de enero de 2020?
+horas_rango_04,horas_rango_04_p04,fecha_formato,,¿Cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento IUACAAS el día 8/1/2020?
+horas_rango_04,horas_rango_04_p05,orden,,"¿Cuántas horas, el día 2020-01-08, estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento IUACAAS?"
+horas_rango_04,horas_rango_04_p06,orden,,"La humedad relativa del aire en el compartimento IUACAAS, ¿cuántas horas estuvo fuera del rango de 60 a 90 % el día 2020-01-08?"
+horas_rango_04,horas_rango_04_p07,abreviatura,,"Comp. IUACAAS, 2020-01-08: núm. de horas con HR del aire fuera del rango 60-90 %?"
+horas_rango_04,horas_rango_04_p08,fecha_relativa,2020-01-09,¿Cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento IUACAAS el día de ayer?
+horas_rango_04,horas_rango_04_p09,typo,,¿Cuántas horas estuvo la humedad relativa del aire fuera del rnago de 60 a 90 % en el compartimento IUACAAS el día 2020-01-08?
+horas_rango_04,horas_rango_04_p10,mixta,2020-01-08,¿Cuántas hrs se salió hoy la humedad relativa del aire del rango 60-90 % en IUACAAS?
+horas_rango_05,horas_rango_05_p01,sinonimo,,¿Cuántas horas estuvo la temperatura del aire fuera de la banda de 17 a 27 °C en el compartimento IUACAAS el día 2020-05-17?
+horas_rango_05,horas_rango_05_p02,sinonimo,,¿Qué número de horas pasó la temperatura del aire fuera del rango comprendido entre 17 y 27 °C en el compartimento IUACAAS el 2020-05-17?
+horas_rango_05,horas_rango_05_p03,fecha_formato,,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento IUACAAS el domingo 17 de mayo de 2020?
+horas_rango_05,horas_rango_05_p04,fecha_formato,,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento IUACAAS el día 17/05/2020?
+horas_rango_05,horas_rango_05_p05,orden,,"En el compartimento IUACAAS, el día 2020-05-17, ¿la temperatura del aire cuántas horas estuvo fuera del rango de 17 a 27 °C?"
+horas_rango_05,horas_rango_05_p06,orden,,"El día 2020-05-17, fuera del rango de 17 a 27 °C, ¿cuántas horas estuvo la temperatura del aire en el compartimento IUACAAS?"
+horas_rango_05,horas_rango_05_p07,abreviatura,,Horas de T aire fuera de 17 a 27 °C en comp. IUACAAS el 2020-05-17?
+horas_rango_05,horas_rango_05_p08,fecha_relativa,2020-05-17,¿Cuántas horas estuvo hoy la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento IUACAAS?
+horas_rango_05,horas_rango_05_p09,typo,,¿Cuántas horas estuvo la temperatura del arie fuera del rango de 17 a 27 °C en el compartimento IUACAAS el dia 2020-05-17?
+horas_rango_05,horas_rango_05_p10,mixta,2020-05-18,"Ayer, ¿cuánto tiempo (en horas) no estuvo la temperatura del aire entre 17 y 27 °C en IUACAAS?"
+horas_rango_06,horas_rango_06_p01,sinonimo,,¿Cuántas horas en total pasó la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento AICU a lo largo de la semana del 2020-04-06 al 2020-04-12?
+horas_rango_06,horas_rango_06_p02,sinonimo,,¿Cuántas horas estuvo la humedad relativa del aire por debajo de 60 % o por encima de 90 % en el compartimento AICU en la semana del 2020-04-06 al 2020-04-12?
+horas_rango_06,horas_rango_06_p03,fecha_formato,,¿Cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento AICU durante la semana del 6 al 12 de abril de 2020?
+horas_rango_06,horas_rango_06_p04,fecha_formato,,¿Cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento AICU durante la semana ISO 15 de 2020?
+horas_rango_06,horas_rango_06_p05,orden,,"Durante la semana del 2020-04-06 al 2020-04-12, ¿cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento AICU?"
+horas_rango_06,horas_rango_06_p06,orden,,"En el compartimento AICU, la humedad relativa del aire, ¿cuántas horas estuvo fuera del rango de 60 a 90 % durante la semana del 2020-04-06 al 2020-04-12?"
+horas_rango_06,horas_rango_06_p07,abreviatura,,"Hrs de HR del aire fuera de 60-90 % en comp. AICU, sem. 2020-04-06 a 2020-04-12?"
+horas_rango_06,horas_rango_06_p08,fecha_relativa,2020-04-13,¿Cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento AICU durante la semana que terminó ayer?
+horas_rango_06,horas_rango_06_p09,typo,,¿Cuántas horas estuvo la humedsd relativa del aire fuera del rango de 60 a 90 % en el compartimento AICU durante la semana del 2020-04-06 al 2020-04-12?
+horas_rango_06,horas_rango_06_p10,mixta,,"Del lunes 6 al domingo 12 de abril de 2020, ¿cuántas h quedó la HR del aire fuera de 60-90 % en AICU?"
+horas_rango_07,horas_rango_07_p01,sinonimo,,¿Cuántas horas acumuló la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento Digilog en la semana del 2020-04-13 al 2020-04-19?
+horas_rango_07,horas_rango_07_p02,sinonimo,,¿Durante cuántas horas la temperatura del aire se salió del intervalo de 17 a 27 °C en el compartimento Digilog a lo largo de la semana del 2020-04-13 al 2020-04-19?
+horas_rango_07,horas_rango_07_p03,fecha_formato,,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento Digilog durante la semana del 13/04/2020 al 19/04/2020?
+horas_rango_07,horas_rango_07_p04,fecha_formato,,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento Digilog durante la semana 2020-W16?
+horas_rango_07,horas_rango_07_p05,orden,,"En el compartimento Digilog, durante la semana del 2020-04-13 al 2020-04-19, ¿cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C?"
+horas_rango_07,horas_rango_07_p06,orden,,"¿Cuántas horas estuvo fuera del rango de 17 a 27 °C, durante la semana del 2020-04-13 al 2020-04-19, la temperatura del aire en el compartimento Digilog?"
+horas_rango_07,horas_rango_07_p07,abreviatura,,"T aire fuera de 17-27 °C: ¿cuántas h? Comp. Digilog, sem. del 2020-04-13 al 2020-04-19."
+horas_rango_07,horas_rango_07_p08,fecha_relativa,2020-04-22,¿Cuántas horas estuvo la temperatura del aire fuera del rango de 17 a 27 °C en el compartimento Digilog la semana pasada?
+horas_rango_07,horas_rango_07_p09,typo,,¿Cuántas horas estuvo la tempertura del aire fuera del rango de 17 a 27 °C en el compartimento Digilog durante la semana del 2020-04-13 al 2020-04-19?
+horas_rango_07,horas_rango_07_p10,mixta,2020-04-19,"En lo que va de la semana, ¿cuántas horas lleva la temp. del aire de Digilog fuera de 17-27 °C?"
+horas_rango_08,horas_rango_08_p01,sinonimo,,¿Cuántas horas permaneció la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento Automatoes en la semana del 2020-05-04 al 2020-05-10?
+horas_rango_08,horas_rango_08_p02,sinonimo,,"¿Cuánto tiempo, medido en horas, estuvo la humedad relativa del aire fuera del intervalo de 60 a 90 % en el compartimento Automatoes durante la semana comprendida entre el 2020-05-04 y el 2020-05-10?"
+horas_rango_08,horas_rango_08_p03,fecha_formato,,¿Cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento Automatoes durante la semana del 4 al 10 de mayo de 2020?
+horas_rango_08,horas_rango_08_p04,fecha_formato,,¿Cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento Automatoes durante la semana del lunes 4 al domingo 10 de mayo de 2020?
+horas_rango_08,horas_rango_08_p05,orden,,"Durante la semana del 2020-05-04 al 2020-05-10, en el compartimento Automatoes, ¿cuántas horas estuvo la humedad relativa del aire fuera del rango de 60 a 90 %?"
+horas_rango_08,horas_rango_08_p06,orden,,"La humedad relativa del aire, ¿cuántas horas estuvo fuera del rango de 60 a 90 % en el compartimento Automatoes durante la semana del 2020-05-04 al 2020-05-10?"
+horas_rango_08,horas_rango_08_p07,abreviatura,,"Comp. Automatoes, sem. 2020-05-04 al 2020-05-10: h con HR del aire fuera de 60-90 %?"
+horas_rango_08,horas_rango_08_p08,fecha_relativa,2020-05-10,¿Cuántas horas ha estado la humedad relativa del aire fuera del rango de 60 a 90 % en el compartimento Automatoes esta semana?
+horas_rango_08,horas_rango_08_p09,typo,,¿Cuántas horas estuvo la hmuedad relativa del aire fuera del rango de 60 a 90 % en el compartimento Automatoes durante la semana del 2020-05-04 al 2020-05-10?
+horas_rango_08,horas_rango_08_p10,mixta,,"Semana 19 de 2020 (ISO), Automatoes: ¿cuántas horas la humedad relativa del aire no se mantuvo dentro de 60 a 90 %?"
+ranking_01,ranking_01_p01,sinonimo,,¿Cuál compartimento logró la utilidad neta más alta en toda la temporada (del 2019-12-16 al 2020-05-29)?
+ranking_01,ranking_01_p02,sinonimo,,¿Qué compartimento obtuvo el mayor beneficio neto a lo largo de la temporada completa (del 2019-12-16 al 2020-05-29)?
+ranking_01,ranking_01_p03,fecha_formato,,¿Qué compartimento tuvo la mayor ganancia neta durante toda la temporada (del 16 de diciembre de 2019 al 29 de mayo de 2020)?
+ranking_01,ranking_01_p04,fecha_formato,,¿Qué compartimento tuvo la mayor ganancia neta durante toda la temporada (del 16/12/2019 al 29/05/2020)?
+ranking_01,ranking_01_p05,orden,,"Durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿qué compartimento tuvo la mayor ganancia neta?"
+ranking_01,ranking_01_p06,orden,,"La mayor ganancia neta durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿qué compartimento la tuvo?"
+ranking_01,ranking_01_p07,abreviatura,,¿Comp. con mayor gan. neta en toda la temporada (2019-12-16 a 2020-05-29)?
+ranking_01,ranking_01_p08,fecha_relativa,2020-05-29,¿Qué compartimento tiene la mayor ganancia neta en lo que va de la temporada?
+ranking_01,ranking_01_p09,typo,,¿Qué compartimento tuvo la mayro ganancia neta durante toda la temporada (del 2019-12-16 al 2020-05-29)?
+ranking_01,ranking_01_p10,mixta,2020-05-29,"Hasta hoy, en toda la temporada, ¿cuál de los compartimentos va primero en utilidad neta?"
+ranking_02,ranking_02_p01,sinonimo,,¿Cuál compartimento pagó menos por la electricidad de iluminación en marzo de 2020?
+ranking_02,ranking_02_p02,sinonimo,,¿En qué compartimento salió más barata la electricidad de iluminación a lo largo de marzo de 2020?
+ranking_02,ranking_02_p03,fecha_formato,,¿Qué compartimento tuvo el menor costo de electricidad de iluminación durante 2020-03?
+ranking_02,ranking_02_p04,fecha_formato,,¿Qué compartimento tuvo el menor costo de electricidad de iluminación del 1 al 31 de marzo de 2020?
+ranking_02,ranking_02_p05,orden,,"Durante el mes de marzo de 2020, ¿qué compartimento tuvo el menor costo de electricidad de iluminación?"
+ranking_02,ranking_02_p06,orden,,"El menor costo de electricidad de iluminación durante el mes de marzo de 2020, ¿qué compartimento lo tuvo?"
+ranking_02,ranking_02_p07,abreviatura,,¿Comp. con menor costo de elec. de ilum. en mar. 2020?
+ranking_02,ranking_02_p08,fecha_relativa,2020-04-08,¿Qué compartimento tuvo el menor costo de electricidad de iluminación el mes pasado?
+ranking_02,ranking_02_p09,typo,,¿Qué compartimento tuvo el menor costo de electircidad de iluminación durante el mes de marzo de 2020?
+ranking_02,ranking_02_p10,mixta,,"En 03/2020, ¿cuál fue el compartimento con el costo mín. de electricidad de iluminación?"
+ranking_03,ranking_03_p01,sinonimo,,¿Cuál compartimento consiguió los mayores ingresos por la venta de tomate en toda la temporada (del 2019-12-16 al 2020-05-29)?
+ranking_03,ranking_03_p02,sinonimo,,¿Qué compartimento ingresó más dinero por vender tomate a lo largo de la temporada completa (del 2019-12-16 al 2020-05-29)?
+ranking_03,ranking_03_p03,fecha_formato,,¿Qué compartimento tuvo el mayor ingreso por venta de tomate durante toda la temporada (16-12-2019 al 29-05-2020)?
+ranking_03,ranking_03_p04,fecha_formato,,¿Qué compartimento tuvo el mayor ingreso por venta de tomate durante toda la temporada (desde el 16 de diciembre de 2019 hasta el 29 de mayo de 2020)?
+ranking_03,ranking_03_p05,orden,,"Durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿qué compartimento tuvo el mayor ingreso por venta de tomate?"
+ranking_03,ranking_03_p06,orden,,¿El mayor ingreso por venta de tomate durante toda la temporada (del 2019-12-16 al 2020-05-29) qué compartimento lo tuvo?
+ranking_03,ranking_03_p07,abreviatura,,"Comp. con el máx. ingreso por venta de tomate, temporada completa (2019-12-16 al 2020-05-29)?"
+ranking_03,ranking_03_p08,fecha_relativa,2020-05-29,¿Qué compartimento tiene el mayor ingreso por venta de tomate en esta temporada?
+ranking_03,ranking_03_p09,typo,,¿Qué compratimento tuvo el mayor ingreso por venta de tomate durante toda la temporada (del 2019-12-16 al 2020-05-29)?
+ranking_03,ranking_03_p10,mixta,,"Del 16 de diciembre de 2019 al 29 de mayo de 2020, ¿en cuál compartimento se ingresó más por ventas de tomate?"
+ranking_04,ranking_04_p01,sinonimo,,¿Cuál compartimento gastó menos dinero en calefacción en enero de 2020?
+ranking_04,ranking_04_p02,sinonimo,,¿Qué compartimento registró el costo de calefacción más bajo a lo largo de enero de 2020?
+ranking_04,ranking_04_p03,fecha_formato,,¿Qué compartimento tuvo el menor costo de calefacción durante el mes 01/2020?
+ranking_04,ranking_04_p04,fecha_formato,,¿Qué compartimento tuvo el menor costo de calefacción del 2020-01-01 al 2020-01-31?
+ranking_04,ranking_04_p05,orden,,"Durante el mes de enero de 2020, ¿qué compartimento tuvo el menor costo de calefacción?"
+ranking_04,ranking_04_p06,orden,,"En costo de calefacción durante el mes de enero de 2020, ¿qué compartimento tuvo el menor?"
+ranking_04,ranking_04_p07,abreviatura,,¿Comp. con el menor costo de calef. en ene. 2020?
+ranking_04,ranking_04_p08,fecha_relativa,2020-02-18,¿Qué compartimento tuvo el menor costo de calefacción el mes pasado?
+ranking_04,ranking_04_p09,typo,,¿Qué compartimento tuvo el menor costo de calefacción durante el mes de enreo de 2020?
+ranking_04,ranking_04_p10,mixta,2020-01-31,¿Qué comp. lleva el menor costo de calefacción este mes?
+ranking_05,ranking_05_p01,sinonimo,,¿Cuál compartimento produjo más tomate en total (sumando clase A y clase B) en mayo de 2020?
+ranking_05,ranking_05_p02,sinonimo,,¿Qué compartimento alcanzó la producción total de tomate más alta (clase A más clase B) a lo largo de mayo de 2020?
+ranking_05,ranking_05_p03,fecha_formato,,¿Qué compartimento tuvo la mayor cosecha total de tomate (clase A más clase B) durante 2020-05?
+ranking_05,ranking_05_p04,fecha_formato,,¿Qué compartimento tuvo la mayor cosecha total de tomate (clase A más clase B) del 01/05/2020 al 29/05/2020?
+ranking_05,ranking_05_p05,orden,,"Durante el mes de mayo de 2020, ¿qué compartimento tuvo la mayor cosecha total de tomate (clase A más clase B)?"
+ranking_05,ranking_05_p06,orden,,"La mayor cosecha total de tomate (clase A más clase B) durante el mes de mayo de 2020, ¿qué compartimento la tuvo?"
+ranking_05,ranking_05_p07,abreviatura,,"Comp. con mayor cosecha total de tomate (cl. A + cl. B), may. 2020?"
+ranking_05,ranking_05_p08,fecha_relativa,2020-05-29,¿Qué compartimento tiene la mayor cosecha total de tomate (clase A más clase B) en lo que va del mes?
+ranking_05,ranking_05_p09,typo,,¿Qué compartimento tuvo la mayor cosehca total de tomate (clase A más clase B) durante el mes de mayo de 2020?
+ranking_05,ranking_05_p10,mixta,2020-05-29,"Este mes, ¿cuál compartimento va a la cabeza en kg cosechados de tomate, contando clase A y clase B?"
+ranking_06,ranking_06_p01,sinonimo,,¿Cuál compartimento consumió menos electricidad en iluminación en toda la temporada (del 2019-12-16 al 2020-05-29)?
+ranking_06,ranking_06_p02,sinonimo,,¿Qué compartimento usó la menor cantidad de energía eléctrica para las lámparas a lo largo de la temporada completa (del 2019-12-16 al 2020-05-29)?
+ranking_06,ranking_06_p03,fecha_formato,,¿Qué compartimento tuvo el menor consumo de electricidad de iluminación durante toda la temporada (del 16 de diciembre de 2019 al 29 de mayo de 2020)?
+ranking_06,ranking_06_p04,fecha_formato,,¿Qué compartimento tuvo el menor consumo de electricidad de iluminación durante toda la temporada (del 16/12/2019 al 29/05/2020)?
+ranking_06,ranking_06_p05,orden,,"Durante toda la temporada (del 2019-12-16 al 2020-05-29), ¿qué compartimento tuvo el menor consumo de electricidad de iluminación?"
+ranking_06,ranking_06_p06,orden,,"En consumo de electricidad de iluminación, ¿qué compartimento tuvo el menor durante toda la temporada (del 2019-12-16 al 2020-05-29)?"
+ranking_06,ranking_06_p07,abreviatura,,¿Comp. con menor consumo de elec. de ilum. en toda la temporada (2019-12-16 a 2020-05-29)?
+ranking_06,ranking_06_p08,fecha_relativa,2020-05-29,¿Qué compartimento tiene el menor consumo de electricidad de iluminación desde el inicio de la temporada hasta hoy?
+ranking_06,ranking_06_p09,typo,,¿Qué compartimento tuvo el menor consmuo de electricidad de iluminación durante toda la temporada (del 2019-12-16 al 2020-05-29)?
+ranking_06,ranking_06_p10,mixta,2020-05-29,Comp. que menos kWh de electricidad de iluminación ha consumido en lo que va de la temporada?
+ranking_07,ranking_07_p01,sinonimo,,¿Cuál compartimento recolectó más tomate de clase A en mayo de 2020?
+ranking_07,ranking_07_p02,sinonimo,,¿Qué compartimento logró la producción más alta de tomate clase A a lo largo de mayo de 2020?
+ranking_07,ranking_07_p03,fecha_formato,,¿Qué compartimento tuvo la mayor cosecha de tomate clase A durante el mes 05/2020?
+ranking_07,ranking_07_p04,fecha_formato,,¿Qué compartimento tuvo la mayor cosecha de tomate clase A del 1 al 29 de mayo de 2020?
+ranking_07,ranking_07_p05,orden,,"Durante el mes de mayo de 2020, ¿qué compartimento tuvo la mayor cosecha de tomate clase A?"
+ranking_07,ranking_07_p06,orden,,"De tomate clase A, ¿qué compartimento tuvo la mayor cosecha durante el mes de mayo de 2020?"
+ranking_07,ranking_07_p07,abreviatura,,¿Comp. con la máx. cosecha de tomate cl. A en may. 2020?
+ranking_07,ranking_07_p08,fecha_relativa,2020-05-29,¿Qué compartimento tiene la mayor cosecha de tomate clase A este mes?
+ranking_07,ranking_07_p09,typo,,¿Qué compartimento tuvo la mayor cosecha de tomate calse A durante el mes de mayo de 2020?
+ranking_07,ranking_07_p10,mixta,,"En 2020-05, que compartimento cosecho mas tomate de clase A?"
+ranking_08,ranking_08_p01,sinonimo,,¿Cuál compartimento gastó menos dinero en CO2 en mayo de 2020?
+ranking_08,ranking_08_p02,sinonimo,,¿En qué compartimento fue más bajo el costo del dióxido de carbono a lo largo de mayo de 2020?
+ranking_08,ranking_08_p03,fecha_formato,,¿Qué compartimento tuvo el menor costo de CO2 durante 2020-05?
+ranking_08,ranking_08_p04,fecha_formato,,¿Qué compartimento tuvo el menor costo de CO2 del 2020-05-01 al 2020-05-29?
+ranking_08,ranking_08_p05,orden,,"Durante el mes de mayo de 2020, ¿qué compartimento tuvo el menor costo de CO2?"
+ranking_08,ranking_08_p06,orden,,"El menor costo de CO2, ¿qué compartimento lo tuvo durante el mes de mayo de 2020?"
+ranking_08,ranking_08_p07,abreviatura,,"Comp. con costo mín. de CO2, may. 2020?"
+ranking_08,ranking_08_p08,fecha_relativa,2020-05-29,¿Qué compartimento tiene el menor costo de CO2 desde el primero del mes hasta hoy?
+ranking_08,ranking_08_p09,typo,,¿Qué compartimento tuvo el menor cotso de CO2 durante el mes de mayo de 2020?
+ranking_08,ranking_08_p10,mixta,2020-05-29,¿Cuál es el comp. que menos ha pagado de CO2 en lo que va del mes?

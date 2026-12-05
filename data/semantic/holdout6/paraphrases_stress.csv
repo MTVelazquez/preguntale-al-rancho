@@ -1,0 +1,181 @@
+qid,pid,category,today,text
+max_dia_01,max_dia_01_p01,fecha_formato,,¿Cuál fue el valor máximo de temperatura del aire (Tair) en el compartimento Reference el día 17/02/2020?
+max_dia_01,max_dia_01_p02,sinonimo,,¿Cuál fue la temperatura del aire (Tair) más alta que se registró en el compartimento Reference el día 2020-02-17?
+max_dia_01,max_dia_01_p03,abreviatura,,"¿T máx. del aire (Tair), comp. Reference, 2020-02-17?"
+max_dia_02,max_dia_02_p01,fecha_formato,,¿Cuál fue el valor máximo de concentración de CO2 del aire (CO2air) en el compartimento Reference el martes 25 de febrero de 2020?
+max_dia_02,max_dia_02_p02,sinonimo,,¿Cuál fue el pico de concentración de CO2 en el aire (CO2air) del compartimento Reference el día 2020-02-25?
+max_dia_02,max_dia_02_p03,fecha_relativa,2020-02-26,¿Cuál fue ayer el valor máximo de concentración de CO2 del aire (CO2air) en el compartimento Reference?
+max_dia_03,max_dia_03_p01,fecha_formato,,¿Cuál fue el valor máximo de temperatura del tubo de calefacción de riel (PipeLow) en el compartimento Digilog el día 28 de marzo de 2020?
+max_dia_03,max_dia_03_p02,abreviatura,,"Máx. de temp. del tubo de calef. de riel (PipeLow), comp. Digilog, día 2020-03-28?"
+max_dia_03,max_dia_03_p03,typo,,¿Cuál fue el valor máxmio de temperatura del tubo de calefaccion de riel (PipeLow) en el compartimento Digilog el día 2020-03-28?
+max_dia_04,max_dia_04_p01,fecha_formato,,¿Cuál fue el valor mínimo de humedad relativa del aire (Rhair) en el compartimento Digilog el día 17-02-2020?
+max_dia_04,max_dia_04_p02,orden,,"El día 2020-02-17, en el compartimento Digilog, ¿cuál fue el valor mínimo de humedad relativa del aire (Rhair)?"
+max_dia_04,max_dia_04_p03,mixta,2020-02-19,¿HR mín. del aire (Rhair) en comp. Digilog anteayer?
+max_dia_05,max_dia_05_p01,sinonimo,,¿A cuánto subió como máximo la temperatura del aire (Tair) dentro del compartimento AICU el día 2020-01-28?
+max_dia_05,max_dia_05_p02,fecha_relativa,2020-01-28,¿Cuál ha sido hoy el valor máximo de temperatura del aire (Tair) en el compartimento AICU?
+max_dia_05,max_dia_05_p03,orden,,"En el compartimento AICU, ¿cuál fue el día 2020-01-28 el valor máximo de temperatura del aire (Tair)?"
+max_dia_06,max_dia_06_p01,abreviatura,,Conc. máx. de CO2 del aire (CO2air) en comp. AICU el 2019-12-29?
+max_dia_06,max_dia_06_p02,typo,,¿Cuál fue el vlaor máximo de concentración de CO2 del aire (CO2air) en el compartimento AICU el día 2019-12-29?
+max_dia_06,max_dia_06_p03,mixta,,"El domingo 29 de diciembre de 2019, ¿cuál fue el nivel más alto de CO2 en el aire (CO2air) que se midió en AICU?"
+media_semana_01,media_semana_01_p01,fecha_formato,,¿Cuál fue el promedio de temperatura del aire (Tair) en el compartimento Reference durante la semana del 27 de abril al 3 de mayo de 2020?
+media_semana_01,media_semana_01_p02,sinonimo,,¿Cuál fue la temperatura media del aire (Tair) en el compartimento Reference a lo largo de la semana del 2020-04-27 al 2020-05-03?
+media_semana_01,media_semana_01_p03,fecha_relativa,2020-05-06,¿Cuál fue el promedio de temperatura del aire (Tair) en el compartimento Reference la semana pasada?
+media_semana_02,media_semana_02_p01,fecha_formato,,¿Cuál fue el promedio de concentración de CO2 del aire (CO2air) en el compartimento IUACAAS durante la semana 52 de 2019?
+media_semana_02,media_semana_02_p02,abreviatura,,"Prom. de conc. de CO2 del aire (CO2air), comp. IUACAAS, sem. 2019-12-23 a 2019-12-29?"
+media_semana_02,media_semana_02_p03,typo,,¿Cuál fue el promeido de concentración de CO2 del aire (CO2air) en el compartimento IUACAAS durante la semana del 2019-12-23 al 2019-12-29?
+media_semana_03,media_semana_03_p01,fecha_formato,,¿Cuál fue el promedio de humedad relativa del aire (Rhair) en el compartimento Reference durante la semana del 11/05/2020 al 17/05/2020?
+media_semana_03,media_semana_03_p02,orden,,"Durante la semana del 2020-05-11 al 2020-05-17, ¿cuál fue en el compartimento Reference el promedio de humedad relativa del aire (Rhair)?"
+media_semana_03,media_semana_03_p03,mixta,2020-05-18,¿HR prom. del aire (Rhair) en comp. Reference en la semana que terminó ayer?
+media_semana_04,media_semana_04_p01,sinonimo,,¿Qué valor medio tuvo el déficit de humedad (HumDef) en el compartimento Digilog en la semana del 2020-02-17 al 2020-02-23?
+media_semana_04,media_semana_04_p02,fecha_relativa,2020-02-23,¿Cuál ha sido el promedio de déficit de humedad (HumDef) en el compartimento Digilog esta semana?
+media_semana_04,media_semana_04_p03,orden,,"En el compartimento Digilog, durante la semana del 2020-02-17 al 2020-02-23, ¿cuál fue el promedio de déficit de humedad (HumDef)?"
+media_semana_05,media_semana_05_p01,abreviatura,,"¿T prom. del aire (Tair) en comp. TheAutomators, sem. del 2020-03-09 al 2020-03-15?"
+media_semana_05,media_semana_05_p02,typo,,¿Cuál fue el promedio de tempertaura del aire (Tair) en el compartimento TheAutomators durante la semana del 2020-03-09 al 2020-03-15?
+media_semana_05,media_semana_05_p03,mixta,,"Del lunes 9 al domingo 15 de marzo de 2020, ¿qué temperatura media del aire (Tair) hubo en TheAutomators?"
+media_semana_06,media_semana_06_p01,fecha_formato,,¿Cuál fue el promedio de concentración de CO2 del aire (CO2air) en el compartimento Reference durante la semana 2020-W13?
+media_semana_06,media_semana_06_p02,sinonimo,,¿Cuál fue la concentración media de CO2 en el aire (CO2air) del compartimento Reference en la semana del 2020-03-23 al 2020-03-29?
+media_semana_06,media_semana_06_p03,abreviatura,,"CO2 del aire (CO2air) prom. en comp. Reference, sem. 2020-03-23 al 2020-03-29?"
+horas_umbral_01,horas_umbral_01_p01,fecha_formato,,¿Cuántas horas estuvo humedad relativa del aire (Rhair) por encima de 80 % en el compartimento TheAutomators el día 26 de diciembre de 2019?
+horas_umbral_01,horas_umbral_01_p02,abreviatura,,¿Cuántas h estuvo la HR del aire (Rhair) por encima de 80 % en comp. TheAutomators el 2019-12-26?
+horas_umbral_01,horas_umbral_01_p03,typo,,¿Cuántas horas estuvo humedad relativa del aire (Rhair) por encmia de 80 % en el compartimento TheAutomators el día 2019-12-26?
+horas_umbral_02,horas_umbral_02_p01,fecha_formato,,¿Cuántas horas estuvo temperatura del aire (Tair) por encima de 21 °C en el compartimento AICU el sábado 14 de marzo de 2020?
+horas_umbral_02,horas_umbral_02_p02,orden,,"El día 2020-03-14, ¿cuántas horas estuvo por encima de 21 °C la temperatura del aire (Tair) en el compartimento AICU?"
+horas_umbral_02,horas_umbral_02_p03,mixta,2020-03-15,¿Cuántas horas superó ayer los 21 °C la temperatura del aire (Tair) en AICU?
+horas_umbral_03,horas_umbral_03_p01,sinonimo,,¿Durante cuántas horas la concentración de CO2 del aire (CO2air) rebasó las 650 ppm en el compartimento TheAutomators el día 2020-04-09?
+horas_umbral_03,horas_umbral_03_p02,fecha_relativa,2020-04-11,¿Cuántas horas estuvo anteayer la concentración de CO2 del aire (CO2air) por encima de 650 ppm en el compartimento TheAutomators?
+horas_umbral_03,horas_umbral_03_p03,orden,,"En el compartimento TheAutomators, el día 2020-04-09, ¿cuántas horas estuvo la concentración de CO2 del aire (CO2air) por encima de 650 ppm?"
+horas_umbral_04,horas_umbral_04_p01,abreviatura,,"Hrs. con H.R. del aire (Rhair) por encima de 75 %, comp. AICU, 2020-05-14?"
+horas_umbral_04,horas_umbral_04_p02,typo,,¿Cuátnas horas estuvo humedad relativa del aire (Rhair) por encima de 75 % en el compartimento AICU el día 2020-05-14?
+horas_umbral_04,horas_umbral_04_p03,mixta,,"El 14/05/2020 en AICU, ¿cuánto tiempo en horas pasó la humedad relativa del aire (Rhair) arriba de 75 %?"
+horas_umbral_05,horas_umbral_05_p01,fecha_formato,,¿Cuántas horas estuvo temperatura del aire (Tair) por encima de 24.5 °C en el compartimento AICU el día 17/05/2020?
+horas_umbral_05,horas_umbral_05_p02,sinonimo,,¿Cuántas horas se mantuvo la temperatura del aire (Tair) arriba de 24.5 °C en el compartimento AICU el día 2020-05-17?
+horas_umbral_05,horas_umbral_05_p03,abreviatura,,"¿Cuántas hrs. estuvo la temp. del aire (Tair) por encima de 24.5 °C, comp. AICU, 2020-05-17?"
+horas_umbral_06,horas_umbral_06_p01,fecha_formato,,¿Cuántas horas estuvo concentración de CO2 del aire (CO2air) por encima de 600 ppm en el compartimento IUACAAS el lunes 11 de mayo de 2020?
+horas_umbral_06,horas_umbral_06_p02,sinonimo,,¿Cuántas horas pasó el nivel de CO2 del aire (CO2air) por arriba de 600 ppm en el compartimento IUACAAS el día 2020-05-11?
+horas_umbral_06,horas_umbral_06_p03,fecha_relativa,2020-05-11,¿Cuántas horas ha estado hoy la concentración de CO2 del aire (CO2air) por encima de 600 ppm en el compartimento IUACAAS?
+hora_max_01,hora_max_01_p01,fecha_formato,,¿A qué hora se registró el valor máximo de temperatura del aire (Tair) en el compartimento IUACAAS el día 24 de enero de 2020?
+hora_max_01,hora_max_01_p02,orden,,"El día 2020-01-24, en el compartimento IUACAAS, ¿a qué hora se registró el valor máximo de temperatura del aire (Tair)?"
+hora_max_01,hora_max_01_p03,mixta,,¿A qué hora fue la T máx. del aire (Tair) en comp. IUACAAS el 24/01/2020?
+hora_max_02,hora_max_02_p01,sinonimo,,¿A qué hora llegó a su punto más alto la radiación solar global exterior (Iglob) afuera del invernadero el día 2020-01-03?
+hora_max_02,hora_max_02_p02,fecha_relativa,2020-01-04,¿A qué hora se registró ayer el valor máximo de radiación solar global exterior (Iglob) en el exterior?
+hora_max_02,hora_max_02_p03,orden,,"En el exterior, el día 2020-01-03, ¿a qué hora se registró el valor máximo de radiación solar global exterior (Iglob)?"
+hora_max_03,hora_max_03_p01,abreviatura,,"¿A qué h se registró el máx. de temp. exterior (Tout), en el exterior, día 2020-01-03?"
+hora_max_03,hora_max_03_p02,typo,,¿A qué hora se regsitró el valor máximo de temperatura exterior (Tout) en el exterior el día 2020-01-03?
+hora_max_03,hora_max_03_p03,mixta,,"El viernes 3 de enero de 2020, ¿a qué hora alcanzó su máximo la temperatura exterior (Tout) afuera del invernadero?"
+hora_max_04,hora_max_04_p01,fecha_formato,,¿A qué hora se registró el valor máximo de temperatura del aire (Tair) en el compartimento Digilog el domingo 8 de marzo de 2020?
+hora_max_04,hora_max_04_p02,sinonimo,,¿A qué hora del día se dio el pico de temperatura del aire (Tair) en el compartimento Digilog el día 2020-03-08?
+hora_max_04,hora_max_04_p03,abreviatura,,"Hora del máx. de T aire (Tair), comp. Digilog, día 2020-03-08?"
+hora_max_05,hora_max_05_p01,fecha_formato,,¿A qué hora se registró el valor máximo de radiación solar global exterior (Iglob) en el exterior el día 04/05/2020?
+hora_max_05,hora_max_05_p02,sinonimo,,¿A qué hora se midió la mayor radiación solar global exterior (Iglob) en el exterior el día 2020-05-04?
+hora_max_05,hora_max_05_p03,fecha_relativa,2020-05-06,¿A qué hora se registró anteayer el valor máximo de radiación solar global exterior (Iglob) en el exterior?
+hora_max_06,hora_max_06_p01,fecha_formato,,¿A qué hora se registró el valor máximo de temperatura exterior (Tout) en el exterior el día 9 de abril de 2020?
+hora_max_06,hora_max_06_p02,abreviatura,,"¿A qué hora se registró la T ext. máx. (Tout), en el exterior, el 2020-04-09?"
+hora_max_06,hora_max_06_p03,typo,,¿A qué hroa se registró el valor máximo de temperatura exterior (Tout) en el exterior el día 2020-04-09?
+dia_max_semana_01,dia_max_semana_01_p01,sinonimo,,"En la semana del 2020-01-06 al 2020-01-12, ¿cuál fue el día en que más energía de calefacción (Heat_cons) se consumió en el compartimento AICU?"
+dia_max_semana_01,dia_max_semana_01_p02,fecha_relativa,2020-01-15,"La semana pasada, ¿qué día tuvo el mayor valor de consumo de energía de calefacción (Heat_cons) en el compartimento AICU?"
+dia_max_semana_01,dia_max_semana_01_p03,orden,,¿Qué día tuvo el mayor valor de consumo de energía de calefacción (Heat_cons) en el compartimento AICU en la semana del 2020-01-06 al 2020-01-12?
+dia_max_semana_02,dia_max_semana_02_p01,abreviatura,,Sem. 2019-12-23 a 2019-12-29: ¿qué día tuvo el máx. de elec. de ilum. en hrs. pico (ElecHigh) en comp. Digilog?
+dia_max_semana_02,dia_max_semana_02_p02,typo,,"En la semana del 2019-12-23 al 2019-12-29, ¿qué día tuvo el mayor valor de elecrticidad de iluminación en horas pico (ElecHigh) en el compartimento Digilog?"
+dia_max_semana_02,dia_max_semana_02_p03,mixta,,¿Qué día de la semana 52 de 2019 fue el de mayor consumo de electricidad de iluminación en horas pico (ElecHigh) en Digilog?
+dia_max_semana_03,dia_max_semana_03_p01,fecha_formato,,"En la semana del 27 de enero al 2 de febrero de 2020, ¿qué día tuvo el mayor valor de agua de riego (Irr) en el compartimento Automatoes?"
+dia_max_semana_03,dia_max_semana_03_p02,sinonimo,,"En la semana del 2020-01-27 al 2020-02-02, ¿en qué fecha se aplicó la mayor cantidad de agua de riego (Irr) en el compartimento Automatoes?"
+dia_max_semana_03,dia_max_semana_03_p03,abreviatura,,"Sem. del 2020-01-27 al 2020-02-02, comp. Automatoes: ¿día con el máx. de agua de riego (Irr)?"
+dia_max_semana_04,dia_max_semana_04_p01,fecha_formato,,"En la semana del 24/02/2020 al 01/03/2020, ¿qué día tuvo el mayor promedio diario de temperatura del aire (Tair) en el compartimento Reference?"
+dia_max_semana_04,dia_max_semana_04_p02,sinonimo,,"En la semana del 2020-02-24 al 2020-03-01, ¿cuál fue el día con la temperatura media diaria del aire (Tair) más alta en el compartimento Reference?"
+dia_max_semana_04,dia_max_semana_04_p03,fecha_relativa,2020-03-02,"En la semana que terminó ayer, ¿qué día tuvo el mayor promedio diario de temperatura del aire (Tair) en el compartimento Reference?"
+dia_max_semana_05,dia_max_semana_05_p01,fecha_formato,,"En la semana 14 de 2020, ¿qué día tuvo el mayor valor de consumo de energía de calefacción (Heat_cons) en el compartimento TheAutomators?"
+dia_max_semana_05,dia_max_semana_05_p02,abreviatura,,"En la sem. del 2020-03-30 al 2020-04-05, ¿qué día tuvo el máx. consumo de energía de calef. (Heat_cons) en comp. TheAutomators?"
+dia_max_semana_05,dia_max_semana_05_p03,typo,,"En la semana del 2020-03-30 al 2020-04-05, ¿qué día tuvo el mayor valor de consuom de energía de calefacción (Heat_cons) en el compartimento TheAutomators?"
+dia_max_semana_06,dia_max_semana_06_p01,fecha_formato,,"En la semana del lunes 9 al domingo 15 de marzo de 2020, ¿qué día tuvo el mayor valor de electricidad de iluminación en horas pico (ElecHigh) en el compartimento Automatoes?"
+dia_max_semana_06,dia_max_semana_06_p02,orden,,"En el compartimento Automatoes, ¿qué día de la semana del 2020-03-09 al 2020-03-15 tuvo el mayor valor de electricidad de iluminación en horas pico (ElecHigh)?"
+dia_max_semana_06,dia_max_semana_06_p03,mixta,2020-03-18,"La sem. pasada, ¿qué día tuvo el máx. de elec. de ilum. en horas pico (ElecHigh) el comp. Automatoes?"
+comparar_01,comparar_01_p01,abreviatura,,"Día 2020-03-07: ¿qué comp. tuvo el mayor prom. diario de T del aire (Tair), IUACAAS o Digilog?"
+comparar_01,comparar_01_p02,typo,,"El día 2020-03-07, ¿qué compartimento tuvo el mayor promedio diaro de temperatura del aire (Tair): IUACAAS o Digilog?"
+comparar_01,comparar_01_p03,mixta,,"¿Dónde fue más alta la temperatura media diaria del aire (Tair) el sábado 7 de marzo de 2020, en IUACAAS o en Digilog?"
+comparar_02,comparar_02_p01,fecha_formato,,"El día 03/02/2020, ¿qué compartimento tuvo el mayor promedio diario de concentración de CO2 del aire (CO2air): TheAutomators o Automatoes?"
+comparar_02,comparar_02_p02,sinonimo,,"El día 2020-02-03, ¿cuál de los dos compartimentos promedió más CO2 en el aire (CO2air) a lo largo del día: TheAutomators o Automatoes?"
+comparar_02,comparar_02_p03,abreviatura,,"2020-02-03, prom. diario de CO2 del aire (CO2air): ¿cuál fue mayor, comp. TheAutomators o comp. Automatoes?"
+comparar_03,comparar_03_p01,fecha_formato,,"El día 15 de marzo de 2020, ¿qué compartimento tuvo el mayor promedio diario de humedad relativa del aire (Rhair): AICU o TheAutomators?"
+comparar_03,comparar_03_p02,sinonimo,,"El día 2020-03-15, ¿en cuál compartimento fue más alta la media diaria de humedad relativa del aire (Rhair): AICU o TheAutomators?"
+comparar_03,comparar_03_p03,fecha_relativa,2020-03-16,"Ayer, ¿qué compartimento tuvo el mayor promedio diario de humedad relativa del aire (Rhair): AICU o TheAutomators?"
+comparar_04,comparar_04_p01,fecha_formato,,"El martes 11 de febrero de 2020, ¿qué compartimento tuvo el mayor promedio diario de temperatura del aire (Tair): Digilog o AICU?"
+comparar_04,comparar_04_p02,abreviatura,,"El 2020-02-11, ¿mayor temp. prom. diaria del aire (Tair): comp. Digilog o comp. AICU?"
+comparar_04,comparar_04_p03,typo,,"El día 2020-02-11, ¿qué compartimento tuvo el mayor promedio diario de tmeperatura del aire (Tair): Digilog o AICU?"
+comparar_05,comparar_05_p01,fecha_formato,,"El día 23-04-2020, ¿qué compartimento tuvo el mayor promedio diario de concentración de CO2 del aire (CO2air): Reference o TheAutomators?"
+comparar_05,comparar_05_p02,orden,,"Entre Reference y TheAutomators, ¿qué compartimento tuvo el mayor promedio diario de concentración de CO2 del aire (CO2air) el día 2020-04-23?"
+comparar_05,comparar_05_p03,mixta,2020-04-23,"Hoy, ¿qué comp. lleva el mayor prom. diario de CO2 del aire (CO2air): Reference o TheAutomators?"
+comparar_06,comparar_06_p01,sinonimo,,"El día 2020-03-04, ¿qué compartimento registró la humedad relativa del aire (Rhair) media diaria más alta: AICU o TheAutomators?"
+comparar_06,comparar_06_p02,fecha_relativa,2020-03-06,"Anteayer, ¿qué compartimento tuvo el mayor promedio diario de humedad relativa del aire (Rhair): AICU o TheAutomators?"
+comparar_06,comparar_06_p03,orden,,"¿Qué compartimento, AICU o TheAutomators, tuvo el mayor promedio diario de humedad relativa del aire (Rhair) el día 2020-03-04?"
+perfil_dia_01,perfil_dia_01_p01,fecha_formato,,"Para el compartimento AICU el día 14/02/2020, da el promedio diario de la temperatura del aire (Tair), de la humedad relativa del aire (Rhair) y de la concentración de CO2 (CO2air)."
+perfil_dia_01,perfil_dia_01_p02,sinonimo,,"Para el compartimento AICU el día 2020-02-14, dime la media del día de la temperatura del aire (Tair), de la humedad relativa del aire (Rhair) y del nivel de CO2 (CO2air)."
+perfil_dia_01,perfil_dia_01_p03,abreviatura,,"Comp. AICU, 2020-02-14: prom. diario de T aire (Tair), HR (Rhair) y conc. de CO2 (CO2air)."
+perfil_dia_02,perfil_dia_02_p01,fecha_formato,,"Para el compartimento IUACAAS el lunes 20 de abril de 2020, da el promedio diario de la temperatura del aire (Tair), de la humedad relativa del aire (Rhair) y de la concentración de CO2 (CO2air)."
+perfil_dia_02,perfil_dia_02_p02,sinonimo,,"Del compartimento IUACAAS el día 2020-04-20, necesito los valores medios diarios de la temperatura del aire (Tair), la humedad relativa del aire (Rhair) y la concentración de dióxido de carbono (CO2air)."
+perfil_dia_02,perfil_dia_02_p03,fecha_relativa,2020-04-21,"Para el compartimento IUACAAS ayer, da el promedio diario de la temperatura del aire (Tair), de la humedad relativa del aire (Rhair) y de la concentración de CO2 (CO2air)."
+perfil_dia_03,perfil_dia_03_p01,fecha_formato,,"Para el compartimento Digilog el día 14 de febrero de 2020, da el promedio diario de la temperatura del aire (Tair), de la humedad relativa del aire (Rhair) y de la concentración de CO2 (CO2air)."
+perfil_dia_03,perfil_dia_03_p02,abreviatura,,"Prom. diario de temp. del aire (Tair), hum. rel. del aire (Rhair) y conc. CO2 (CO2air) en comp. Digilog, día 2020-02-14."
+perfil_dia_03,perfil_dia_03_p03,typo,,"Para el compartimento Digilog el día 2020-02-14, da el promdeio diario de la temperatura del aire (Tair), de la humedad relativa del aire (Rhair) y de la concentracion de CO2 (CO2air)."
+perfil_dia_04,perfil_dia_04_p01,fecha_formato,,"Para el compartimento Automatoes el día 26-04-2020, da el promedio diario de la temperatura del aire (Tair), de la humedad relativa del aire (Rhair) y de la concentración de CO2 (CO2air)."
+perfil_dia_04,perfil_dia_04_p02,orden,,"Da el promedio diario de la temperatura del aire (Tair), de la humedad relativa del aire (Rhair) y de la concentración de CO2 (CO2air) para el compartimento Automatoes el día 2020-04-26."
+perfil_dia_04,perfil_dia_04_p03,mixta,2020-04-28,"¿Cuánto promediaron anteayer la temperatura del aire (Tair), la humedad relativa del aire (Rhair) y la concentración de CO2 (CO2air) en Automatoes? Dame los tres promedios diarios."
+perfil_dia_05,perfil_dia_05_p01,sinonimo,,"Para el compartimento Digilog el día 2020-04-18, indica cuánto promediaron en el día la temperatura del aire (Tair), la humedad relativa del aire (Rhair) y la concentración de CO2 (CO2air)."
+perfil_dia_05,perfil_dia_05_p02,fecha_relativa,2020-04-18,"Para el compartimento Digilog hoy, da el promedio diario de la temperatura del aire (Tair), de la humedad relativa del aire (Rhair) y de la concentración de CO2 (CO2air)."
+perfil_dia_05,perfil_dia_05_p03,orden,,"El día 2020-04-18, para el compartimento Digilog, da de la temperatura del aire (Tair), de la humedad relativa del aire (Rhair) y de la concentración de CO2 (CO2air) el promedio diario."
+perfil_dia_06,perfil_dia_06_p01,abreviatura,,"Comp. AICU, día 2020-04-28: da el prom. diario de la T del aire (Tair), la H.R. del aire (Rhair) y la conc. de CO2 (CO2air)."
+perfil_dia_06,perfil_dia_06_p02,typo,,"Para el compartimento AICU el día 2020-04-28, da el promedio diario de la temperatrua del aire (Tair), de la humedad relatvia del aire (Rhair) y de la concentración de CO2 (CO2air)."
+perfil_dia_06,perfil_dia_06_p03,mixta,,"Temperatura del aire (Tair), humedad relativa del aire (Rhair) y concentración de CO2 (CO2air): ¿cuál fue la media diaria de cada una en AICU el martes 28 de abril de 2020?"
+suma_semana_01,suma_semana_01_p01,fecha_formato,,¿Cuánto sumó agua de riego (Irr) en el compartimento Digilog durante la semana del 3 al 9 de febrero de 2020? (en L/m2)
+suma_semana_01,suma_semana_01_p02,sinonimo,,¿Cuál fue el total de agua de riego (Irr) aplicada en el compartimento Digilog a lo largo de la semana del 2020-02-03 al 2020-02-09? Responde en L/m2.
+suma_semana_01,suma_semana_01_p03,fecha_relativa,2020-02-10,¿Cuánto sumó el agua de riego (Irr) en el compartimento Digilog en la semana que terminó ayer? (en L/m2)
+suma_semana_02,suma_semana_02_p01,fecha_formato,,¿Cuánto sumó consumo de energía de calefacción (Heat_cons) en el compartimento IUACAAS durante la semana 2020-W10? (en MJ/m2)
+suma_semana_02,suma_semana_02_p02,abreviatura,,"Suma de consumo de energía de calef. (Heat_cons), comp. IUACAAS, sem. 2020-03-02 a 2020-03-08, en MJ/m2?"
+suma_semana_02,suma_semana_02_p03,typo,,¿Cuánto sumó consumo de enrgía de calefacción (Heat_cons) en el compartimento IUACAAS durante la semana del 2020-03-02 al 2020-03-08? (en MJ/m2)
+suma_semana_03,suma_semana_03_p01,fecha_formato,,¿Cuánto sumó agua de drenaje (Drain) en el compartimento AICU durante la semana del 27/01/2020 al 02/02/2020? (en L/m2)
+suma_semana_03,suma_semana_03_p02,orden,,"Durante la semana del 2020-01-27 al 2020-02-02, en el compartimento AICU, ¿cuánto sumó agua de drenaje (Drain)? (en L/m2)"
+suma_semana_03,suma_semana_03_p03,mixta,2020-02-05,¿Cuántos L/m2 de agua de drenaje (Drain) se acumularon en total en AICU la semana pasada?
+suma_semana_04,suma_semana_04_p01,sinonimo,,¿A cuánto ascendió en total la electricidad de iluminación en horas pico (ElecHigh) del compartimento AICU en la semana del 2020-03-02 al 2020-03-08? Dalo en kWh/m2.
+suma_semana_04,suma_semana_04_p02,fecha_relativa,2020-03-08,¿Cuánto sumó la electricidad de iluminación en horas pico (ElecHigh) en el compartimento AICU en los últimos 7 días? (en kWh/m2)
+suma_semana_04,suma_semana_04_p03,orden,,"En kWh/m2, ¿cuánto sumó durante la semana del 2020-03-02 al 2020-03-08 la electricidad de iluminación en horas pico (ElecHigh) en el compartimento AICU?"
+suma_semana_05,suma_semana_05_p01,abreviatura,,"Suma de agua de riego (Irr) en comp. Automatoes, sem. del 2020-04-27 al 2020-05-03 (L/m2)?"
+suma_semana_05,suma_semana_05_p02,typo,,¿Cuánto sumó agua de reigo (Irr) en el compartimento Automatoes durante la semana del 2020-04-27 al 2020-05-03? (en L/m2)
+suma_semana_05,suma_semana_05_p03,mixta,,"Del lunes 27 de abril al domingo 3 de mayo de 2020, ¿cuántos litros por m2 de agua de riego (Irr) se dieron en total en Automatoes?"
+suma_semana_06,suma_semana_06_p01,fecha_formato,,¿Cuánto sumó consumo de energía de calefacción (Heat_cons) en el compartimento IUACAAS durante la semana 20 de 2020? (en MJ/m2)
+suma_semana_06,suma_semana_06_p02,sinonimo,,¿Cuánta energía de calefacción (Heat_cons) se consumió en total en el compartimento IUACAAS durante la semana del 2020-05-11 al 2020-05-17? Indícalo en MJ/m2.
+suma_semana_06,suma_semana_06_p03,abreviatura,,"Tot. de consumo de energía de calef. (Heat_cons) en comp. IUACAAS, sem. 2020-05-11 al 2020-05-17, MJ/m2?"
+max_comps_01,max_comps_01_p01,fecha_formato,,"El día 02/04/2020, ¿cuál fue el valor máximo de temperatura del aire (Tair) en cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_01,max_comps_01_p02,abreviatura,,"Día 2020-04-02: T máx. del aire (Tair) en c/u de los 6 comp. (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_01,max_comps_01_p03,typo,,"El día 2020-04-02, ¿cuál fue el valor máximo de temperatura del aire (Tair) en cada uno de los seis compartimentso (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_02,max_comps_02_p01,fecha_formato,,"El viernes 27 de diciembre de 2019, ¿cuál fue el valor máximo de concentración de CO2 del aire (CO2air) en cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_02,max_comps_02_p02,orden,,"En cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators), ¿cuál fue el valor máximo de concentración de CO2 del aire (CO2air) el día 2019-12-27?"
+max_comps_02,max_comps_02_p03,mixta,,"27/12/2019: conc. máx. de CO2 del aire (CO2air) en c/u de los 6 comp. (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)."
+max_comps_03,max_comps_03_p01,sinonimo,,"El día 2020-04-19, ¿qué temperatura del aire (Tair) más alta se registró en cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_03,max_comps_03_p02,fecha_relativa,2020-04-20,"Ayer, ¿cuál fue el valor máximo de temperatura del aire (Tair) en cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_03,max_comps_03_p03,orden,,"¿Cuál fue, en cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators), el valor máximo de temperatura del aire (Tair) el día 2020-04-19?"
+max_comps_04,max_comps_04_p01,abreviatura,,"El 2020-01-13, ¿temp. máx. del aire (Tair) en cada uno de los seis comp. (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_04,max_comps_04_p02,typo,,"El día 2020-01-13, ¿cuál fue el valor máxmo de temperatura del aire (Tair) en cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_04,max_comps_04_p03,mixta,2020-01-15,"Para cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators), dime la máxima de temperatura del aire (Tair) de anteayer."
+max_comps_05,max_comps_05_p01,fecha_formato,,"El día 17 de marzo de 2020, ¿cuál fue el valor máximo de concentración de CO2 del aire (CO2air) en cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_05,max_comps_05_p02,sinonimo,,"El día 2020-03-17, ¿qué pico de CO2 en el aire (CO2air) alcanzó cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_05,max_comps_05_p03,abreviatura,,"Máx. de conc. de CO2 del aire (CO2air) el 2020-03-17 en los 6 comp.: Reference, AICU, Automatoes, Digilog, IUACAAS y TheAutomators."
+max_comps_06,max_comps_06_p01,fecha_formato,,"El jueves 21/05/2020, ¿cuál fue el valor máximo de temperatura del aire (Tair) en cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_06,max_comps_06_p02,sinonimo,,"El día 2020-05-21, ¿cuál fue la máxima de temperatura del aire (Tair) que marcó cada compartimento de los seis (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+max_comps_06,max_comps_06_p03,fecha_relativa,2020-05-21,"Hoy, ¿cuál ha sido el valor máximo de temperatura del aire (Tair) en cada uno de los seis compartimentos (Reference, AICU, Automatoes, Digilog, IUACAAS, TheAutomators)?"
+resumen_semana_01,resumen_semana_01_p01,fecha_formato,,"Para el compartimento IUACAAS en la semana del 23 al 29 de marzo de 2020, da el promedio semanal de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air), y la suma semanal del consumo de calefacción (Heat_cons) y del agua de riego (Irr)."
+resumen_semana_01,resumen_semana_01_p02,orden,,"Da el promedio semanal de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air), y la suma semanal del consumo de calefacción (Heat_cons) y del agua de riego (Irr), para el compartimento IUACAAS en la semana del 2020-03-23 al 2020-03-29."
+resumen_semana_01,resumen_semana_01_p03,mixta,,"Comp. IUACAAS, sem. 13 de 2020: prom. semanal de T aire (Tair), HR (Rhair) y CO2 (CO2air), y suma semanal de consumo de calef. (Heat_cons) y agua de riego (Irr)."
+resumen_semana_02,resumen_semana_02_p01,sinonimo,,"Para el compartimento AICU en la semana del 2019-12-30 al 2020-01-05, dime la media de la semana de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air), y el total de la semana del consumo de calefacción (Heat_cons) y del agua de riego (Irr)."
+resumen_semana_02,resumen_semana_02_p02,fecha_relativa,2020-01-08,"Para el compartimento AICU en la semana pasada, da el promedio semanal de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air), y la suma semanal del consumo de calefacción (Heat_cons) y del agua de riego (Irr)."
+resumen_semana_02,resumen_semana_02_p03,orden,,"En la semana del 2019-12-30 al 2020-01-05, para el compartimento AICU, da la suma semanal del consumo de calefacción (Heat_cons) y del agua de riego (Irr), y el promedio semanal de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air)."
+resumen_semana_03,resumen_semana_03_p01,abreviatura,,"Comp. Digilog, sem. del 2020-03-23 al 2020-03-29: prom. semanal de temp. del aire (Tair), hum. rel. (Rhair) y CO2 (CO2air), y suma semanal de consumo de calef. (Heat_cons) y agua de riego (Irr)."
+resumen_semana_03,resumen_semana_03_p02,typo,,"Para el compartimento Digilog en la semana del 2020-03-23 al 2020-03-29, da el promedio semanal de la temperatura del aire (Tair), de la humeadd relativa (Rhair) y del CO2 (CO2air), y la suma semnaal del consumo de calefacción (Heat_cons) y del agua de riego (Irr)."
+resumen_semana_03,resumen_semana_03_p03,mixta,,"Del lunes 23 al domingo 29 de marzo de 2020 en Digilog: ¿cuánto promediaron en la semana la temperatura del aire (Tair), la humedad relativa (Rhair) y el CO2 (CO2air), y cuánto sumaron en la semana el consumo de calefacción (Heat_cons) y el agua de riego (Irr)?"
+resumen_semana_04,resumen_semana_04_p01,fecha_formato,,"Para el compartimento Reference en la semana del 23/12/2019 al 29/12/2019, da el promedio semanal de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air), y la suma semanal del consumo de calefacción (Heat_cons) y del agua de riego (Irr)."
+resumen_semana_04,resumen_semana_04_p02,sinonimo,,"Para el compartimento Reference en la semana del 2019-12-23 al 2019-12-29, reporta el valor medio semanal de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air), y el acumulado semanal del consumo de calefacción (Heat_cons) y del agua de riego (Irr)."
+resumen_semana_04,resumen_semana_04_p03,abreviatura,,"Sem. 2019-12-23 a 2019-12-29, comp. Reference: prom. semanal de T del aire (Tair), H.R. (Rhair) y CO2 (CO2air), y suma semanal de consumo de calef. (Heat_cons) y de agua de riego (Irr)."
+resumen_semana_05,resumen_semana_05_p01,fecha_formato,,"Para el compartimento Reference en la semana 2020-W01, da el promedio semanal de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air), y la suma semanal del consumo de calefacción (Heat_cons) y del agua de riego (Irr)."
+resumen_semana_05,resumen_semana_05_p02,sinonimo,,"Para el compartimento Reference en la semana del 2019-12-30 al 2020-01-05, necesito cuánto promediaron en la semana la temperatura del aire (Tair), la humedad relativa (Rhair) y el CO2 (CO2air), y cuánto totalizaron en la semana el consumo de calefacción (Heat_cons) y el agua de riego (Irr)."
+resumen_semana_05,resumen_semana_05_p03,fecha_relativa,2020-01-05,"Para el compartimento Reference en esta semana, da el promedio semanal de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air), y la suma semanal del consumo de calefacción (Heat_cons) y del agua de riego (Irr)."
+resumen_semana_06,resumen_semana_06_p01,fecha_formato,,"Para el compartimento Automatoes en la semana del lunes 13 al domingo 19 de abril de 2020, da el promedio semanal de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air), y la suma semanal del consumo de calefacción (Heat_cons) y del agua de riego (Irr)."
+resumen_semana_06,resumen_semana_06_p02,abreviatura,,"Comp. Automatoes, sem. 2020-04-13 al 2020-04-19: da el prom. semanal de la T del aire (Tair), la HR (Rhair) y el CO2 (CO2air), y la suma semanal del consumo de calef. (Heat_cons) y del agua de riego (Irr)."
+resumen_semana_06,resumen_semana_06_p03,typo,,"Para el compartimento Automatoes en la semana del 2020-04-13 al 2020-04-19, da el promedio semanal de la temperatura del aire (Tair), de la humedad relativa (Rhair) y del CO2 (CO2air), y la suma semanal del consumo de calefaccón (Heat_cons) y del agua de rieog (Irr)."

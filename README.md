@@ -89,6 +89,36 @@ Abre http://localhost:8773 y http://localhost:8773/vivo. La primera vez arma la 
 | ¿Cómo le fue a C3 en abril? | Le falta el dato: pregunta de vuelta con opciones |
 | ¿Con qué fumigo la plaga de mi repollo? | Habla de algo que el rancho no tiene: lo dice |
 
+## Pruebas
+
+No necesitan los modelos ni internet. Tardan menos de un minuto.
+
+```bash
+.venv/bin/python tests/tests.py
+```
+
+```bash
+.venv/bin/python tests/tests_rancho.py
+```
+
+```bash
+.venv/bin/python tests/tests_turboquant.py
+```
+
+Qué revisan:
+
+- **La DP es exacta.** Se compara con fuerza bruta en 1,100 árboles chicos y con OR-Tools CP-SAT, un solver de
+  programación entera escrito aparte con las mismas reglas, en 60 árboles de 20 a 150 nodos y en las 60 preguntas del
+  invernadero con 4 presupuestos. Da la misma utilidad y el mismo costo en todos. El greedy no llega al óptimo en 40
+  de esos 60 árboles.
+- **La selección es válida.** Respeta el presupuesto, una opción por nodo y la precedencia, y una opción de herramienta
+  no deja entrar a su subárbol.
+- **Las reducciones no cambian el óptimo.** Quitar subárboles sin utilidad y opciones dominadas da el mismo resultado.
+- **El cálculo exacto coincide con las respuestas de referencia** de las preguntas del invernadero.
+- **Los conjuntos retenidos no cambiaron.** Las preguntas de `data/semantic/holdout*` se comparan con su huella SHA-1.
+- **El enrutador** manda cada pregunta canónica a su parte del rancho y pide aclaración cuando no se sabe.
+- **TurboQuant** comprime la caché con el error que predice el artículo.
+
 ## Estructura
 
 | Carpeta | Qué tiene |
@@ -97,11 +127,20 @@ Abre http://localhost:8773 y http://localhost:8773/vivo. La primera vez arma la 
 | `granja/` | El campo abierto: catálogo de variables, árbol, analizadores, herramientas y el rancho ficticio |
 | `rancho/` | El enrutador, el revisor y la entrada única que junta las dos partes |
 | `app/` | La demo: servidor (`nuestro.py`), las dos páginas y el filtro de palabras que el rancho no conoce (`ajenas.py`) |
+| `tests/` | Las pruebas |
+| `experiments/` | Los scripts de experimentos que usan las pruebas |
 | `results/parser_lora/` | El adaptador LoRA del analizador del invernadero |
 | `data/agc2019/` | Los datos públicos del invernadero |
+| `data/semantic/` | Las preguntas del invernadero: de diseño, de contraste y los conjuntos retenidos |
+
+## Licencia
+
+El código es MIT (`LICENSE`). Autores: Marcelo Treviño Velázquez, Aarón Vicente Oliva Alemán, Andrés Antonio
+Palacios Treviño y Daniel Iván González Morejón.
 
 ## Licencias de terceros
 
 - Datos del Autonomous Greenhouse Challenge 2019: CC0.
+- Modelos Qwen3 de Alibaba: Apache 2.0. El adaptador LoRA se entrenó sobre Qwen3-1.7B.
 - Fuentes Manrope y Source Sans 3: SIL Open Font License.
 - El logotipo es del Tecnológico de Monterrey.
