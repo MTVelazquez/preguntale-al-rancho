@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rancho en tiempo real</title>
+<style>
+@font-face { font-family: "Manrope"; src: url(/fonts/manrope-400.ttf); font-weight: 400; }
+@font-face { font-family: "Manrope"; src: url(/fonts/manrope-600.ttf); font-weight: 600; }
+@font-face { font-family: "Manrope"; src: url(/fonts/manrope-700.ttf); font-weight: 700; }
+@font-face { font-family: "Source Sans 3"; src: url(/fonts/source-400.ttf); font-weight: 400; }
+@font-face { font-family: "Source Sans 3"; src: url(/fonts/source-600.ttf); font-weight: 600; }
+/* Colores del póster. Texto a 7:1 o más contra su fondo, bordes y marcas a 3:1 o más (WebAIM). */
+:root {
+  --cabeza: #0f4a2b; --verde: #1f7a4d; --verde-osc: #14532f; --verde-claro: #e7f1ea;
+  --azul: #24548f; --azul-osc: #0b2e59; --azul-claro: #e8eef6; --ambar: #a65f00; --ambar-claro: #fbecd2;
+  --tinta: #16241c; --tenue: #3f4a44; --borde: #6b7570; --fondo: #eef0ec;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body { font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif; color: var(--tinta); background: var(--fondo);
+       display: flex; flex-direction: column; font-size: 16px; line-height: 1.35; overflow: hidden; }
+h1, h2, button, .num, .pill, nav a, .fase b { font-family: "Manrope", "Helvetica Neue", Arial, sans-serif; }
+
+header { flex: none; background: var(--cabeza); color: #fff; display: flex; align-items: center; gap: 22px; padding: 12px 24px; }
+header img { height: 40px; display: block; }
+header .raya { width: 2px; align-self: stretch; background: #fff; }
+header h1 { font-size: 24px; font-weight: 700; line-height: 1.1; }
+header p { font-size: 15px; color: #dff0d8; margin-top: 3px; }
+nav { display: flex; gap: 8px; margin-left: auto; flex: none; }
+nav a { white-space: nowrap; }
+@media (max-width: 1500px) { header p { display: none; } }
+nav a { color: #fff; text-decoration: none; font-weight: 700; font-size: 15px; padding: 8px 16px; border-radius: 999px; border: 2px solid #fff; }
+nav a.on { background: #fff; color: var(--verde-osc); }
+nav a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.pill { background: #fff; color: var(--tinta); border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 700;
+        display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.pill .punto { width: 10px; height: 10px; border-radius: 50%; background: var(--ambar); }
+.pill.ok .punto { background: var(--verde); }
+
+main { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 430px; gap: 16px; padding: 16px 24px 20px; }
+.panel { background: #fff; border: 1.5px solid var(--borde); border-radius: 14px; min-height: 0; }
+h2 { font-size: 15px; font-weight: 700; color: var(--tenue); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
+
+.chat { display: flex; flex-direction: column; min-height: 0; }
+.mensajes { flex: 1; overflow: auto; padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+.vacio { margin: auto; text-align: center; color: var(--tenue); max-width: 520px; }
+.vacio b { display: block; font-family: "Manrope"; font-size: 22px; color: var(--tinta); margin-bottom: 6px; }
+.yo { align-self: flex-end; max-width: 75%; background: var(--verde-claro); border: 1.5px solid var(--verde); border-radius: 14px 14px 4px 14px;
+      padding: 10px 14px; font-size: 17px; }
+.el { align-self: flex-start; max-width: 85%; border: 1.5px solid var(--borde); border-radius: 14px 14px 14px 4px; padding: 12px 16px; background: #fff; }
+.el .meta { font-family: "Manrope"; font-weight: 700; font-size: 13px; color: var(--tenue); text-transform: uppercase; letter-spacing: 0.04em; }
+.el .meta.inv { color: var(--azul-osc); } .el .meta.cam { color: var(--verde-osc); }
+.el .crudo { margin-top: 6px; font-size: 15px; color: var(--tenue); background: var(--fondo); border-radius: 8px; padding: 6px 10px; word-break: break-word; }
+.el .crudo .cursor { display: inline-block; width: 8px; height: 16px; background: var(--tinta); vertical-align: -3px; margin-left: 2px;
+                     animation: parpadea 0.9s steps(1) infinite; }
+@keyframes parpadea { 50% { opacity: 0; } }
+.el .final { margin-top: 8px; font-family: "Manrope"; font-weight: 700; font-size: 32px; color: var(--verde-osc); line-height: 1.1; }
+.el .final small { font-size: 17px; }
+.el .final.calla { font-size: 19px; color: var(--tinta); }
+.el .que { font-size: 15px; margin-top: 2px; }
+.el .sellos { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.sello { font-size: 13px; font-family: "Manrope"; font-weight: 700; border: 1.5px solid var(--verde); color: var(--verde-osc); border-radius: 999px; padding: 2px 10px; }
+.sello.gris { border-color: var(--borde); color: var(--tenue); }
+.sello.ambar { border-color: var(--ambar); color: #5a3300; background: var(--ambar-claro); }
+/* encuesta: la pregunta de vuelta con opciones, una por renglón */
+.aclara { margin-top: 6px; min-width: min(420px, 70vw); }
+.aclara .q { font-family: "Manrope"; font-weight: 700; font-size: 19px; color: var(--azul-osc); line-height: 1.25; }
+.aclara .nota { font-size: 14px; color: var(--tenue); margin-top: 2px; }
+.aclara .ops { margin-top: 10px; border-top: 1px solid var(--borde); }
+.aclara .op { display: grid; grid-template-columns: 26px 1fr; gap: 12px; align-items: center; width: 100%; height: auto;
+              padding: 9px 8px; border: none; border-bottom: 1px solid var(--borde); border-radius: 0; background: none;
+              text-align: left; color: var(--tinta); font-family: "Source Sans 3", Arial, sans-serif; font-weight: 400; cursor: pointer; }
+.aclara .op:hover { background: var(--verde-claro); }
+.aclara .op .n { width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--verde); color: var(--verde-osc);
+                 display: grid; place-items: center; font-family: "Manrope"; font-weight: 700; font-size: 13px; }
+.aclara .op b { display: block; font-family: "Manrope"; font-weight: 700; font-size: 15px; line-height: 1.25; }
+.aclara .op small { display: block; font-size: 14px; color: var(--tenue); }
+.aclara .op input { width: 100%; border: 1.5px solid var(--borde); border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 15px; color: var(--tinta); background: #fff; }
+.aclara .op input::placeholder { color: var(--tenue); }
+.aclara .op input:focus { outline: 3px solid var(--azul); outline-offset: 1px; }
+.aclara .otra { cursor: text; }
+.aclara.cerrada .op { cursor: default; }
+.aclara.cerrada .op:not(.elegida) { display: none; }
+.aclara .op.elegida { background: var(--verde-claro); }
+.aclara .op.elegida .n { background: var(--verde-osc); border-color: var(--verde-osc); color: #fff; }
+.yo .compuesta { display: block; font-size: 13px; color: var(--tenue); margin-top: 3px; }
+
+.entrada { border-top: 1.5px solid var(--borde); padding: 12px 16px 14px; display: flex; flex-direction: column; gap: 10px; }
+.fila { display: flex; gap: 10px; align-items: stretch; }
+textarea { flex: 1; height: 56px; resize: none; border: 1.5px solid var(--borde); border-radius: 10px; padding: 8px 12px; font: inherit; font-size: 17px; color: var(--tinta); }
+textarea:focus { outline: 3px solid var(--azul); outline-offset: 1px; }
+button { height: 40px; padding: 0 16px; border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+         border: 1.5px solid var(--verde); background: #fff; color: var(--verde-osc); }
+button.principal { background: var(--verde-osc); border-color: var(--verde-osc); color: #fff; height: auto; min-width: 120px; }
+button:disabled { cursor: default; background: var(--fondo); border-color: var(--borde); color: var(--tenue); }
+button:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; }
+.opciones { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 14px; color: var(--tenue); }
+.seg { display: inline-flex; border: 1.5px solid var(--verde); border-radius: 10px; overflow: hidden; }
+.seg button { border: none; border-radius: 0; height: 34px; font-size: 14px; padding: 0 12px; }
+.seg button + button { border-left: 1.5px solid var(--verde); }
+.seg button.on { background: var(--verde-osc); color: #fff; }
+.ejs { display: flex; gap: 8px; flex-wrap: wrap; }
+.ejs button { height: 32px; font-size: 13px; font-family: "Source Sans 3", Arial, sans-serif; font-weight: 600; border-color: var(--borde); color: var(--tinta); }
+
+aside { display: flex; flex-direction: column; gap: 16px; min-height: 0; overflow: auto; }
+aside .panel { padding: 16px; flex: none; }
+.reloj { font-family: "Manrope"; font-weight: 700; font-size: 54px; line-height: 1; color: var(--tinta); }
+.reloj small { font-size: 22px; color: var(--tenue); }
+.estado { font-size: 15px; color: var(--tenue); margin-top: 6px; min-height: 20px; }
+.barra { display: flex; height: 26px; border-radius: 8px; overflow: hidden; border: 1.5px solid var(--tinta); margin-top: 14px; background: var(--fondo); }
+.barra span { height: 100%; }
+.fases { margin-top: 10px; display: grid; grid-template-columns: 16px 1fr auto; gap: 5px 10px; align-items: center; font-size: 15px; }
+.fases i { width: 14px; height: 14px; border-radius: 3px; display: block; }
+.fases b { text-align: right; font-family: "Manrope"; }
+.cifras { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cifra { border: 1.5px solid var(--verde); background: var(--verde-claro); border-radius: 10px; padding: 8px 10px; }
+.cifra .num { font-size: 24px; font-weight: 700; color: var(--verde-osc); line-height: 1.1; }
+.cifra .num small { font-size: 14px; }
+.cifra .lab { font-size: 13px; color: var(--tenue); margin-top: 2px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { text-align: right; color: var(--tenue); font-family: "Manrope"; font-size: 12px; padding: 4px 6px; border-bottom: 1.5px solid var(--tinta); }
+td { text-align: right; padding: 4px 6px; border-bottom: 1px solid var(--borde); }
+th:first-child, td:first-child { text-align: left; }
+.nota { font-size: 13px; color: var(--tenue); margin-top: 8px; }
+@media (max-width: 1100px) { main { grid-template-columns: 1fr; } body { overflow: auto; height: auto; } .chat { height: 80vh; } header p { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <img src="/img/tec-logo-blanco.png" alt="Tecnológico de Monterrey">
+  <div class="raya"></div>
+  <div>
+    <h1>El rancho en tiempo real</h1>
+    <p>Pregunta y mira cuánto tarda cada fase, con la respuesta escribiéndose mientras el modelo la genera</p>
+  </div>
+  <nav><a href="/">Ver el proceso</a><a href="/vivo" class="on">Tiempo real</a></nav>
+  <div class="pill" id="estado"><span class="punto"></span><span id="estadoTxt">Cargando</span></div>
+</header>
+
+<main>
+  <section class="panel chat">
+    <div class="mensajes" id="mensajes">
+      <div class="vacio" id="vacio"><b>Pregúntale al rancho</b>Todo corre en esta Mac, sin internet. Escribe abajo o toca un ejemplo. A la derecha ves el tiempo real de cada fase.</div>
+    </div>
+    <div class="entrada">
+      <div class="ejs" id="ejs"></div>
+      <div class="fila">
+        <textarea id="texto" placeholder="Escribe tu pregunta y presiona Enter"></textarea>
+        <button class="principal" id="enviar" disabled>Enviar</button>
+      </div>
+      <div class="opciones">
+        <span>Caché KV de la respuesta:</span>
+        <div class="seg" id="kv">
+          <button data-kv="">Normal</button><button data-kv="k8v4" title="claves 8 bits, valores 4 bits">TurboQuant 6 bits</button><button data-kv="k8v2" title="claves 8 bits, valores 2 bits">5 bits</button><button data-kv="k4v4" title="claves y valores 4 bits, como el paper">4 bits</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside>
+    <div class="panel">
+      <h2>Cronómetro</h2>
+      <div class="reloj" id="reloj">0.00<small> s</small></div>
+      <div class="estado" id="fase">Listo para preguntar</div>
+      <div class="barra" id="barra"></div>
+      <div class="fases" id="fases"></div>
+    </div>
+    <div class="panel">
+      <h2>Esta pregunta</h2>
+      <div class="cifras">
+        <div class="cifra"><div class="num" id="c1">–</div><div class="lab">al primer token</div></div>
+        <div class="cifra"><div class="num" id="c2">–</div><div class="lab">velocidad al escribir</div></div>
+        <div class="cifra"><div class="num" id="c3">–</div><div class="lab">tokens en total</div></div>
+        <div class="cifra"><div class="num" id="c4">–</div><div class="lab" id="c4l">caché KV de la respuesta</div></div>
+      </div>
+      <div class="nota" id="nota"></div>
+    </div>
+    <div class="panel">
+      <h2>Para comparar</h2>
+      <table><thead><tr><th>Pregunta</th><th>Caché</th><th>Total</th><th>1er token</th><th>tok/s</th><th>KV</th></tr></thead><tbody id="hist"></tbody></table>
+      <div class="nota">Haz la misma pregunta con la caché normal y con TurboQuant para ver la diferencia.</div>
+    </div>
+  </aside>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const fmtN = n => Number(n).toLocaleString("en-US");
+const FASES = [
+  ["ruta", "Enrutador", "#0b2e59"], ["lectura", "Lectura de la pregunta", "#24548f"], ["dp", "DP con precómputo", "#14532f"],
+  ["prefill", "Qwen3 lee el contexto", "#1f7a4d"], ["escribe", "Qwen3 escribe", "#a65f00"], ["verifica", "Verificador", "#6b7570"],
+  ["revisor", "Revisor Qwen3-4B", "#16241c"]];
+const NOM_KV = { "": "Normal", "k8v4": "TurboQuant 6 bits", "k8v2": "TurboQuant 5 bits", "k4v4": "TurboQuant 4 bits" };
+let kv = "";
+try { kv = localStorage.getItem("kv") || ""; } catch (e) { kv = ""; }
+if (!(kv in NOM_KV)) kv = "";
+let corriendo = false, t0 = 0, marcas = {}, historial = [];
+
+function pintaKV() { [...$("kv").children].forEach(b => b.classList.toggle("on", b.dataset.kv === kv)); }
+$("kv").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; kv = b.dataset.kv; try { localStorage.setItem("kv", kv); } catch (x) {} pintaKV(); });
+pintaKV();
+
+function formato(v) {
+  if (v === null || v === undefined) return "";
+  if (typeof v === "number") return Math.abs(v) >= 100 ? fmtN(Math.round(v * 10) / 10) : String(Number(v.toPrecision(4)));
+  if (Array.isArray(v)) return v.map(formato).join(", ");
+  if (typeof v === "object") return Object.entries(v).map(([k, x]) => k.split("|").slice(-1)[0] + ": " + formato(x)).join("; ");
+  return String(v);
+}
+const bytes = b => b >= 1048576 ? (b / 1048576).toFixed(1) + " MB" : Math.round(b / 1024) + " KB";
+
+function duraciones(fin) {
+  const m = marcas, T = fin !== undefined ? fin : performance.now() - t0, d = {};
+  const a = (x, y) => (x !== undefined && y !== undefined && y >= x) ? y - x : undefined;
+  d.ruta = a(m.ruta_inicio, m.ruta_fin);
+  d.lectura = a(m.ruta_fin, m.dp_inicio !== undefined ? m.dp_inicio : (m.fin !== undefined && m.llm_inicio === undefined ? m.fin : undefined));
+  d.dp = a(m.dp_inicio, m.dp_fin);
+  d.prefill = a(m.llm_inicio, m.primer_token);
+  d.escribe = a(m.primer_token, m.llm_fin);
+  d.verifica = a(m.llm_fin, m.revisor_inicio !== undefined ? m.revisor_inicio : m.fin);
+  d.revisor = a(m.revisor_inicio, m.revisor_fin);
+  return [d, T];
+}
+
+function pintaFases(fin) {
+  const [d, T] = duraciones(fin);
+  const total = Math.max(1, T);
+  $("barra").innerHTML = FASES.filter(([k]) => d[k] !== undefined).map(([k, , c]) =>
+    '<span title="' + k + '" style="background:' + c + ';width:' + (100 * d[k] / total).toFixed(2) + '%"></span>').join("");
+  $("fases").innerHTML = FASES.map(([k, n, c]) => "<i style=\"background:" + c + "\"></i><span>" + n + "</span><b>" +
+    (d[k] === undefined ? "–" : d[k] < 10 ? d[k].toFixed(1) + " ms" : fmtN(Math.round(d[k])) + " ms") + "</b>").join("");
+}
+
+function tic() {
+  if (corriendo) { $("reloj").innerHTML = ((performance.now() - t0) / 1000).toFixed(2) + "<small> s</small>"; pintaFases(); }
+}
+setInterval(tic, 40);
+
+const ESTADOS = { ruta_inicio: "El enrutador decide la parte del rancho", ruta_fin: "Leyendo la pregunta", dp_inicio: "La DP elige el contexto",
+                  dp_fin: "Armando el prompt", llm_inicio: "Qwen3 lee el contexto", primer_token: "Qwen3 está escribiendo",
+                  llm_fin: "El verificador revisa contra el cálculo", revisor_inicio: "El revisor revisa la respuesta", revisor_fin: "Cerrando" };
+
+let pendiente = null;          // la pregunta incompleta a la que el programa le pidió un dato: {texto, plantilla}
+
+function inserta(base, frase) {
+  let t = base.trim(), fin = "";
+  while (t && "?¿. ".includes(t[t.length - 1])) { if (t[t.length - 1] === "?") fin = "?"; t = t.slice(0, -1); }
+  frase = frase.trim();
+  return t + (frase.startsWith(",") ? "" : " ") + frase + (fin || "?");
+}
+
+// la respuesta libre completa la pregunta: con la plantilla («¿Cuál fue {} del lote F4 en abril?») o pegada al final
+function completa(p, t) {
+  t = t.trim();
+  if (t.includes("?")) return t;
+  return p.plantilla ? p.plantilla.replace("{}", t) : inserta(p.texto, t);
+}
+
+// la encuesta: la pregunta de vuelta, una opción por renglón y al final «otra cosa» para escribir
+function encuesta(a, base, elegir) {
+  const box = document.createElement("div"); box.className = "aclara";
+  const q = document.createElement("div"); q.className = "q"; q.textContent = a.pregunta; box.appendChild(q);
+  const n = document.createElement("div"); n.className = "nota";
+  n.textContent = (a.nota ? a.nota + " " : "") + "Elige una opción" + (a.libre ? " o escribe otra cosa." : "."); box.appendChild(n);
+  const ops = document.createElement("div"); ops.className = "ops"; box.appendChild(ops);
+  const cierra = fila => { box.classList.add("cerrada"); fila.classList.add("elegida"); };
+  a.opciones.forEach((o, k) => {
+    const b = document.createElement("button"); b.className = "op"; b.type = "button";
+    b.innerHTML = '<span class="n">' + (k + 1) + "</span><span><b></b>" + (o.detalle ? "<small></small>" : "") + "</span>";
+    b.querySelector("b").textContent = o.etiqueta;
+    if (o.detalle) b.querySelector("small").textContent = o.detalle;
+    b.onclick = () => { if (box.classList.contains("cerrada") || corriendo) return; cierra(b); elegir(o.texto, o.etiqueta, o.dominio); };
+    ops.appendChild(b);
+  });
+  if (a.libre) {
+    const f = document.createElement("label"); f.className = "op otra";
+    f.innerHTML = '<span class="n">' + (a.opciones.length + 1) + '</span><input type="text" aria-label="Otra cosa">';
+    const inp = f.querySelector("input");
+    const k = a.libre.indexOf("por ejemplo");
+    inp.placeholder = k >= 0 ? "Otra cosa, " + a.libre.slice(k) : "Otra cosa";
+    inp.addEventListener("keydown", e => {
+      if (e.key !== "Enter") return;
+      e.preventDefault();
+      const t = inp.value.trim();
+      if (!t || corriendo || box.classList.contains("cerrada")) return;
+      cierra(f); inp.readOnly = true;
+      elegir(completa({ texto: base, plantilla: a.plantilla }, t), t);
+    });
+    ops.appendChild(f);
+  }
+  return box;
+}
+
+async function enviar(texto, extra = {}) {
+  texto = (texto || "").trim();
+  if (!texto || corriendo) return;
+  $("vacio") && $("vacio").remove();
+  $("texto").value = "";
+  let mostrar = extra.etiqueta || texto;
+  // una respuesta corta a la pregunta de vuelta completa la pregunta anterior
+  if (!extra.etiqueta && pendiente && !texto.includes("?") && texto.split(/\s+/).length <= 8) {
+    mostrar = texto; texto = completa(pendiente, texto);
+  }
+  pendiente = null;
+  const yo = document.createElement("div"); yo.className = "yo"; yo.textContent = mostrar;
+  if (mostrar !== texto) { const c = document.createElement("span"); c.className = "compuesta"; c.textContent = texto; yo.appendChild(c); }
+  $("mensajes").appendChild(yo);
+  const el = document.createElement("div"); el.className = "el";
+  el.innerHTML = '<div class="meta">Pensando</div><div class="crudo"><span class="txt"></span><span class="cursor"></span></div>';
+  $("mensajes").appendChild(el); $("mensajes").scrollTop = 1e9;
+  ["c1", "c2", "c3", "c4"].forEach(k => $(k).textContent = "–"); $("nota").textContent = "";
+  corriendo = true; t0 = performance.now(); marcas = {}; $("enviar").disabled = true;
+  const modo = kv;
+  let res = null, crudo = "";
+  try {
+    const r = await fetch("/api/vivo", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ texto, kv: modo, dominio: extra.dominio || null }) });
+    const lector = r.body.getReader(), dec = new TextDecoder();
+    let buf = "";
+    for (;;) {
+      const { value, done } = await lector.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      let k;
+      while ((k = buf.indexOf("\n\n")) >= 0) {
+        const linea = buf.slice(0, k); buf = buf.slice(k + 2);
+        if (!linea.startsWith("data: ")) continue;
+        const ev = JSON.parse(linea.slice(6));
+        marcas[ev.tipo] = ev.t;
+        if (ESTADOS[ev.tipo]) $("fase").textContent = ESTADOS[ev.tipo];
+        if (ev.tipo === "ruta_fin") {
+          const m = el.querySelector(".meta");
+          m.textContent = ev.dominio === "invernadero" ? "Invernadero" : ev.dominio === "campo" ? "Campo abierto" : "No sé de qué parte es";
+          m.className = "meta " + (ev.dominio === "invernadero" ? "inv" : ev.dominio === "campo" ? "cam" : "");
+        }
+        if (ev.tipo === "primer_token") $("c1").innerHTML = fmtN(Math.round(ev.ms)) + "<small> ms</small>";
+        if (ev.tipo === "token") { crudo += ev.texto; el.querySelector(".txt").textContent = "Qwen3 escribe: " + crudo; $("mensajes").scrollTop = 1e9; }
+        if (ev.tipo === "llm_fin") {
+          if (ev.gen_tps) $("c2").innerHTML = Math.round(ev.gen_tps) + "<small> tok/s</small>";
+          if (ev.kv) muestraKV(ev.kv);
+        }
+        if (ev.tipo === "fin") res = ev;
+      }
+    }
+  } catch (e) {
+    res = { error: e.message };
+  }
+  corriendo = false; $("enviar").disabled = false;
+  const tot = res && res.t !== undefined ? res.t : performance.now() - t0;
+  marcas.fin = tot;
+  $("reloj").innerHTML = (tot / 1000).toFixed(2) + "<small> s</small>";
+  pintaFases(tot);
+  $("fase").textContent = res && res.error ? "Algo falló: " + res.error : "Listo en " + (tot / 1000).toFixed(2) + " s";
+  const cur = el.querySelector(".cursor"); cur && cur.remove();
+  if (!crudo) { const c = el.querySelector(".crudo"); c && c.remove(); }
+  if (!res || res.error) return;
+  const calla = res.respuesta === null || res.respuesta === undefined;
+  if (calla && res.aclaracion && res.aclaracion.opciones && res.aclaracion.opciones.length) {
+    const a = res.aclaracion;
+    el.appendChild(encuesta(a, res.texto, (t, etiqueta, dominio) => enviar(t, { etiqueta, dominio })));
+    el.querySelector(".meta").textContent = (el.querySelector(".meta").textContent || "") + ": necesito un dato";
+    pendiente = { texto: res.texto, plantilla: a.plantilla || null };
+    const se0 = document.createElement("div"); se0.className = "sellos";
+    se0.innerHTML = '<span class="sello gris">' + (tot / 1000).toFixed(2) + " s</span>";
+    el.appendChild(se0); $("mensajes").scrollTop = 1e9; $("texto").focus();
+    return;
+  }
+  const fuera = calla && res.aclaracion && res.aclaracion.por === "fuera" ? res.aclaracion : null;
+  const fin = document.createElement("div"); fin.className = "final" + (calla ? " calla" : "");
+  if (fuera) fin.textContent = fuera.pregunta;
+  else fin.innerHTML = calla ? "Prefiere callar: " + (res.abstencion || "no tiene ese dato")
+                             : formato(res.respuesta) + (res.unidad && typeof res.respuesta === "number" ? " <small>" + res.unidad + "</small>" : "");
+  el.appendChild(fin);
+  const que = fuera ? fuera.nota : res.que;
+  if (que) { const q = document.createElement("div"); q.className = "que"; q.textContent = que; el.appendChild(q); }
+  const s = [];
+  if (res.calculo === "igual") s.push(["Coincide con el cálculo exacto", ""]);
+  if (res.calculo === "corregida") s.push(["El verificador corrigió al modelo", "ambar"]);
+  if (res.revisor) s.push([res.revisor.acepta ? "El revisor acepta" : "El revisor calla", res.revisor.acepta ? "" : "gris"]);
+  if (res.verificacion && res.verificacion.estado) s.push(["Satélite contra campo: " + res.verificacion.estado.replaceAll("_", " "), ""]);
+  s.push([(tot / 1000).toFixed(2) + " s", "gris"]);
+  s.push([NOM_KV[modo || ""], modo ? "ambar" : "gris"]);
+  const se = document.createElement("div"); se.className = "sellos";
+  se.innerHTML = s.map(([t, c]) => '<span class="sello ' + c + '">' + t + "</span>").join("");
+  el.appendChild(se); $("mensajes").scrollTop = 1e9;
+  if (res.tokens) $("c3").textContent = fmtN(res.tokens.total);
+  if (res.kv) muestraKV(res.kv);
+  historial.unshift({ q: texto, modo: NOM_KV[modo || ""], t: tot, p: marcas.primer_token !== undefined && marcas.llm_inicio !== undefined ? marcas.primer_token - marcas.llm_inicio : null,
+                      tps: $("c2").textContent, kv: res.kv ? bytes(res.kv.en_uso_bytes) : "–" });
+  historial = historial.slice(0, 8);
+  $("hist").innerHTML = historial.map(h => "<tr><td>" + h.q.slice(0, 26) + (h.q.length > 26 ? "…" : "") + "</td><td>" + h.modo.replace("TurboQuant ", "TQ ") + "</td><td>" +
+    (h.t / 1000).toFixed(2) + " s</td><td>" + (h.p === null ? "–" : fmtN(Math.round(h.p)) + " ms") + "</td><td>" + h.tps.replace(" tok/s", "") + "</td><td>" + h.kv + "</td></tr>").join("");
+}
+
+function muestraKV(m) {
+  $("c4").textContent = bytes(m.en_uso_bytes);
+  $("c4l").textContent = "caché KV de la respuesta (" + fmtN(m.tokens) + " tokens)";
+  const n = m.normal_bytes;
+  $("nota").textContent = m.modo === "turboquant"
+    ? "TurboQuant con claves de " + m.bits_k + " bits y valores de " + m.bits_v + " (" + m.bits_por_numero + " bits por número): " + bytes(m.en_uso_bytes)
+      + ". La caché normal ocuparía " + bytes(n) + ", " + (n / m.en_uso_bytes).toFixed(1) + " veces más."
+    : "La caché normal, en float16, ocupa " + bytes(n) + ". Con TurboQuant de 6 bits serían " + bytes(m.modos.k8v4) + ", sin cambiar el texto en nuestras pruebas.";
+}
+
+$("enviar").onclick = () => enviar($("texto").value);
+$("texto").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); enviar($("texto").value); } });
+
+async function espera() {
+  const r = await fetch("/api/estado").then(r => r.json()).catch(() => ({ estado: "sin conexión" }));
+  const ok = r.estado === "listo";
+  $("estado").classList.toggle("ok", ok);
+  $("estadoTxt").textContent = ok ? "Listo, en esta Mac" : "Cargando modelos";
+  if (r.ejemplos && !$("ejs").children.length) {
+    $("ejs").innerHTML = r.ejemplos.map(x => "<button>" + x.texto.replace(/ Responde en .*$/, "").slice(0, 60) + (x.texto.length > 60 ? "…" : "") + "</button>").join("");
+    [...$("ejs").children].forEach((b, k) => b.onclick = () => enviar(r.ejemplos[k].texto));
+  }
+  $("enviar").disabled = !ok || corriendo;
+  if (!ok) setTimeout(espera, 1500);
+}
+pintaFases(0);
+espera();
+</script>
+</body>
+</html>

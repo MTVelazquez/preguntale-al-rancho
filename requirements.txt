@@ -1,0 +1,11 @@
+# Python 3.12 en una Mac con Apple Silicon (mlx). Versiones con las que se probó la demo.
+numpy==2.5.4
+pandas==3.1.0
+tokenizers==0.23.3
+mlx==0.32.4
+mlx-lm==0.32.2
+transformers==5.20.2
+huggingface-hub==2.2.0
+safetensors==0.8.0
+sentencepiece==0.2.2
+protobuf==6.33.6

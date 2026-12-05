@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pregúntale al rancho</title>
+<style>
+@font-face { font-family: "Manrope"; src: url(/fonts/manrope-400.ttf); font-weight: 400; }
+@font-face { font-family: "Manrope"; src: url(/fonts/manrope-600.ttf); font-weight: 600; }
+@font-face { font-family: "Manrope"; src: url(/fonts/manrope-700.ttf); font-weight: 700; }
+@font-face { font-family: "Source Sans 3"; src: url(/fonts/source-400.ttf); font-weight: 400; }
+@font-face { font-family: "Source Sans 3"; src: url(/fonts/source-600.ttf); font-weight: 600; }
+/* Colores del póster. Texto a 7:1 o más contra su fondo, bordes y marcas a 3:1 o más (WebAIM). */
+:root {
+  --cabeza: #0f4a2b; --verde: #1f7a4d; --verde-osc: #14532f; --verde-claro: #e7f1ea;
+  --azul: #24548f; --azul-osc: #0b2e59; --azul-claro: #e8eef6; --ambar: #a65f00; --ambar-claro: #fbecd2;
+  --tinta: #16241c; --tenue: #3f4a44; --borde: #6b7570; --fondo: #eef0ec;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body { font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif; color: var(--tinta); background: var(--fondo);
+       display: flex; flex-direction: column; font-size: 16px; line-height: 1.35; overflow: hidden; }
+h1, h2, h3, button, .num, .paso .t, .pill { font-family: "Manrope", "Helvetica Neue", Arial, sans-serif; }
+
+header { flex: none; background: var(--cabeza); color: #fff; display: flex; align-items: center; gap: 22px; padding: 12px 24px; }
+header img { height: 40px; display: block; }
+header .raya { width: 2px; align-self: stretch; background: #fff; }
+header h1 { font-size: 24px; font-weight: 700; line-height: 1.1; }
+header p { font-size: 15px; color: #dff0d8; margin-top: 3px; }
+nav { display: flex; gap: 8px; margin-left: auto; flex: none; }
+nav a { white-space: nowrap; }
+@media (max-width: 1500px) { header p { display: none; } }
+nav a { color: #fff; text-decoration: none; font-family: "Manrope", Arial, sans-serif; font-weight: 700; font-size: 15px; padding: 8px 16px;
+        border-radius: 999px; border: 2px solid #fff; }
+nav a.on { background: #fff; color: var(--verde-osc); }
+nav a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.kvsel { margin-top: 10px; font-size: 14px; color: var(--tenue); }
+.seg { display: flex; border: 1.5px solid var(--verde); border-radius: 10px; overflow: hidden; margin-top: 6px; }
+.seg button { flex: 1; border: none; border-radius: 0; height: 34px; font-size: 13px; padding: 0 6px; }
+.seg button + button { border-left: 1.5px solid var(--verde); }
+.seg button.on { background: var(--verde-osc); color: #fff; }
+header .pill { background: #fff; color: var(--tinta); border-radius: 999px; padding: 6px 14px; font-size: 14px;
+               font-weight: 700; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.pill .punto { width: 10px; height: 10px; border-radius: 50%; background: var(--ambar); }
+.pill.ok .punto { background: var(--verde); }
+
+main { flex: 1; min-height: 0; display: grid; grid-template-columns: 340px 1fr 380px; gap: 16px; padding: 16px 24px 20px; }
+.panel { background: #fff; border: 1.5px solid var(--borde); border-radius: 14px; min-height: 0; }
+aside { display: flex; flex-direction: column; gap: 16px; min-height: 0; }
+aside .panel { padding: 16px; }
+h2 { font-size: 15px; font-weight: 700; color: var(--tenue); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
+
+textarea { width: 100%; height: 96px; resize: none; border: 1.5px solid var(--borde); border-radius: 10px; padding: 10px 12px;
+           font: inherit; font-size: 17px; color: var(--tinta); background: #fff; }
+textarea:focus { outline: 3px solid var(--azul); outline-offset: 1px; }
+.fila { display: flex; gap: 10px; margin-top: 10px; }
+button { height: 40px; padding: 0 16px; border-radius: 10px; font-size: 15px; font-weight: 700; cursor: pointer;
+         border: 1.5px solid var(--verde); background: #fff; color: var(--verde-osc); }
+button.principal { background: var(--verde-osc); border-color: var(--verde-osc); color: #fff; flex: 1; }
+button:disabled { cursor: default; background: var(--fondo); border-color: var(--borde); color: var(--tenue); }
+button:focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; }
+
+.ejemplos { display: flex; flex-direction: column; gap: 8px; overflow: auto; min-height: 0; }
+.ej { text-align: left; height: auto; padding: 9px 12px; font-family: "Source Sans 3", Arial, sans-serif; font-weight: 400;
+      font-size: 15px; line-height: 1.25; color: var(--tinta); border-color: var(--borde); }
+.ej .parte { display: inline-block; font-family: "Manrope"; font-weight: 700; font-size: 12px; text-transform: uppercase;
+             letter-spacing: 0.04em; margin-bottom: 3px; }
+.ej .parte.invernadero { color: var(--azul-osc); } .ej .parte.campo { color: var(--verde-osc); } .ej .parte.ajena { color: var(--tenue); }
+.ej:hover { background: var(--fondo); }
+.flex1 { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+
+.leyenda { display: grid; grid-template-columns: 22px 1fr; gap: 7px 10px; align-items: center; font-size: 14px; }
+.sw { width: 18px; height: 18px; border-radius: 50%; }
+.sw.inv { background: var(--azul); } .sw.cam { background: var(--verde); }
+.sw.cam2 { border: 3px solid var(--tinta); background: #fff; border-radius: 4px; height: 6px; }
+.sw.cand { background: #fff; border: 3px solid var(--azul); }
+.sw.ele { background: var(--verde-osc); border: 3px solid #fff; outline: 2px solid var(--verde-osc); }
+.sw.pre { background: var(--ambar); border: 3px solid var(--ambar-claro); outline: 2px solid var(--ambar); }
+
+.lienzo { position: relative; overflow: hidden; }
+canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+canvas.arrastra { cursor: grabbing; }
+.sobre { position: absolute; left: 16px; top: 14px; display: flex; gap: 10px; flex-wrap: wrap; pointer-events: none; }
+.chip { background: #fff; border: 1.5px solid var(--borde); border-radius: 999px; padding: 5px 12px; font-size: 14px; }
+.chip b { font-family: "Manrope"; }
+.controles { position: absolute; right: 14px; bottom: 14px; display: flex; gap: 8px; }
+.controles button { height: 36px; font-size: 14px; }
+.tip { position: absolute; pointer-events: none; background: var(--tinta); color: #fff; font-size: 14px; padding: 5px 9px;
+       border-radius: 6px; display: none; max-width: 320px; }
+.cargando { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: "Manrope";
+            font-weight: 700; color: var(--tenue); font-size: 18px; }
+
+.pasos { display: flex; flex-direction: column; gap: 8px; overflow: auto; min-height: 0; }
+.paso { border: 1.5px solid var(--borde); border-radius: 10px; padding: 9px 12px 10px; display: grid; grid-template-columns: 28px 1fr; gap: 0 10px;
+        opacity: 0.45; transition: opacity 0.4s; }
+.paso.on { opacity: 1; }
+.paso .n { grid-row: 1 / 3; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--borde); display: flex; align-items: center;
+           justify-content: center; font-family: "Manrope"; font-weight: 700; font-size: 13px; color: var(--tenue); }
+.paso.on .n { background: var(--verde-osc); border-color: var(--verde-osc); color: #fff; }
+.paso.calla.on .n { background: var(--tinta); border-color: var(--tinta); }
+.paso .t { font-weight: 700; font-size: 15px; }
+.paso .d { font-size: 14px; color: var(--tenue); margin-top: 2px; word-break: break-word; }
+.paso .d b { color: var(--tinta); }
+
+.respuesta { padding: 16px; border-radius: 14px; background: var(--verde-claro); border: 1.5px solid var(--verde); display: none; }
+.respuesta.calla { background: var(--fondo); border-color: var(--borde); }
+.respuesta .eti { font-family: "Manrope"; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--verde-osc); }
+.respuesta.calla .eti { color: var(--tenue); }
+.respuesta .num { font-size: 38px; font-weight: 700; color: var(--verde-osc); line-height: 1.1; margin-top: 4px; word-break: break-word; }
+.respuesta .num small { font-size: 18px; }
+.respuesta.calla .num { font-size: 20px; color: var(--tinta); }
+.respuesta .que { font-size: 15px; color: var(--tinta); margin-top: 4px; }
+/* encuesta: la pregunta de vuelta con opciones, una por renglón */
+.aclara { display: none; margin-top: 4px; }
+.aclara .nota { font-size: 14px; color: var(--tenue); }
+.aclara .ops { margin-top: 10px; border-top: 1px solid var(--borde); }
+.aclara .op { display: grid; grid-template-columns: 26px 1fr; gap: 12px; align-items: center; width: 100%; height: auto;
+              padding: 9px 8px; border: none; border-bottom: 1px solid var(--borde); border-radius: 0; background: none;
+              text-align: left; color: var(--tinta); font-family: "Source Sans 3", Arial, sans-serif; font-weight: 400; cursor: pointer; }
+.aclara .op:hover { background: #fff; }
+.aclara .op .n { width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--verde); color: var(--verde-osc); background: #fff;
+                 display: grid; place-items: center; font-family: "Manrope"; font-weight: 700; font-size: 13px; }
+.aclara .op b { display: block; font-family: "Manrope"; font-weight: 700; font-size: 15px; line-height: 1.25; }
+.aclara .op small { display: block; font-size: 14px; color: var(--tenue); }
+.aclara .op input { width: 100%; border: 1.5px solid var(--borde); border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 15px; color: var(--tinta); background: #fff; }
+.aclara .op input::placeholder { color: var(--tenue); }
+.aclara .op input:focus { outline: 3px solid var(--azul); outline-offset: 1px; }
+.aclara .otra { cursor: text; }
+.tok { margin-top: 12px; padding-top: 10px; border-top: 1.5px solid var(--verde); }
+.respuesta.calla .tok { border-top-color: var(--borde); }
+.tok .tot { font-family: "Manrope"; font-weight: 700; font-size: 22px; color: var(--tinta); }
+.tok .tot small { font-size: 15px; font-weight: 600; color: var(--tenue); }
+.tok ul { list-style: none; margin-top: 6px; font-size: 14px; color: var(--tenue); }
+.tok li { display: flex; justify-content: space-between; gap: 12px; padding: 2px 0; }
+.tok li b { color: var(--tinta); font-family: "Manrope"; white-space: nowrap; }
+details { font-size: 14px; }
+details summary { cursor: pointer; font-family: "Manrope"; font-weight: 700; color: var(--tenue); }
+details pre { white-space: pre-wrap; font-family: "Source Sans 3", Arial, sans-serif; font-size: 13px; color: var(--tinta); margin-top: 6px;
+              max-height: 150px; overflow: auto; background: var(--fondo); border-radius: 8px; padding: 8px; }
+@media (max-width: 1300px) {
+  main { grid-template-columns: 290px 1fr 320px; gap: 12px; padding: 12px 16px 16px; }
+  header p { display: none; }
+}
+@media (max-width: 1050px) {
+  body { overflow: auto; height: auto; }
+  main { grid-template-columns: 1fr; grid-template-rows: auto 70vh auto; }
+  aside .flex1 { max-height: 260px; }
+  header .pill { display: none; }
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="/img/tec-logo-blanco.png" alt="Tecnológico de Monterrey">
+  <div class="raya"></div>
+  <div>
+    <h1>Pregúntale al rancho</h1>
+    <p>Solo nuestro sistema: enrutador, lectura, DP con precómputo, Qwen3-1.7B local, verificador y revisor</p>
+  </div>
+  <nav><a href="/" class="on">Ver el proceso</a><a href="/vivo">Tiempo real</a></nav>
+  <div class="pill" id="estado"><span class="punto"></span><span id="estadoTxt">Cargando el rancho</span></div>
+</header>
+
+<main>
+  <aside>
+    <div class="panel">
+      <h2>Tu pregunta</h2>
+      <textarea id="texto" placeholder="Por ejemplo: ¿cuál fue el NDVI promedio del lote F4 en julio de 2026?"></textarea>
+      <div class="fila"><button class="principal" id="preguntar" disabled>Preguntar</button></div>
+      <div class="kvsel">Caché KV de la respuesta
+        <div class="seg" id="kv"><button data-kv="">Normal</button><button data-kv="k8v4" title="claves 8 bits, valores 4 bits">TQ 6 bits</button><button data-kv="k8v2" title="claves 8 bits, valores 2 bits">5 bits</button><button data-kv="k4v4" title="claves y valores 4 bits, como el paper">4 bits</button></div>
+      </div>
+    </div>
+    <div class="panel flex1">
+      <h2>Prueba con</h2>
+      <div class="ejemplos" id="ejemplos"></div>
+    </div>
+    <div class="panel">
+      <h2>Cómo leer la red</h2>
+      <div class="leyenda">
+        <span class="sw inv"></span><span>Nodo del invernadero</span>
+        <span class="sw cam"></span><span>Nodo del campo</span>
+        <span class="sw cam2"></span><span>Camino de la pregunta</span>
+        <span class="sw cand"></span><span>Candidatos con utilidad</span>
+        <span class="sw ele"></span><span>Elegidos por la DP</span>
+        <span class="sw pre"></span><span>Precómputo: poda su subárbol</span>
+      </div>
+    </div>
+  </aside>
+
+  <section class="panel lienzo" id="lienzo">
+    <canvas id="red" aria-label="Red de todos los nodos del rancho"></canvas>
+    <div class="sobre" id="sobre"></div>
+    <div class="controles"><button id="repetir" disabled>Repetir</button><button id="todo">Ver todo</button></div>
+    <div class="tip" id="tip"></div>
+    <div class="cargando" id="cargando">Cargando la red del rancho</div>
+  </section>
+
+  <aside>
+    <div class="panel flex1">
+      <h2>Por dónde pasó</h2>
+      <div class="pasos" id="pasos"></div>
+    </div>
+    <div class="respuesta" id="respuesta">
+      <div class="eti" id="resEti">Respuesta</div>
+      <div class="num" id="resNum"></div>
+      <div class="que" id="resQue"></div>
+      <div class="aclara" id="aclara"></div>
+      <div class="tok" id="tok"></div>
+      <details id="ctx" style="margin-top:10px"><summary>Lo que leyó el modelo</summary><pre id="ctxTxt"></pre></details>
+    </div>
+  </aside>
+</main>
+
+<script>
+const C = { tinta: "#16241c", tenue: "#3f4a44", borde: "#6b7570", verde: "#1f7a4d", verdeOsc: "#14532f", verdeClaro: "#e7f1ea",
+            azul: "#24548f", azulOsc: "#0b2e59", azulClaro: "#e8eef6", ambar: "#a65f00", ambarClaro: "#fbecd2" };
+const $ = id => document.getElementById(id);
+const fmtN = n => Number(n).toLocaleString("en-US");
+const POR = { nombre: "nombra un compartimento o un lote", palabra: "por una palabra clave", marco: "por el dato que pide",
+              variable: "por la variable que pide", mixta: "mezcla las dos partes", ambigua: "puede ser de las dos partes",
+              ninguno: "no reconoce de qué parte es", usuario: "tú elegiste la parte", solo_invernadero: "solo hay invernadero" };
+const LECTURA = { acuerdo: "las reglas y Qwen3 entendieron lo mismo", solo_reglas: "lo entendieron las reglas",
+                  solo_qwen3: "lo entendió Qwen3", desacuerdo: "no coincidieron y decidieron las comprobaciones",
+                  ninguno: "no se pudo leer" };
+
+// ------------------------------------------------------------------ red
+let R = null;                 // n, x, y, parent, dom, depth, etiquetas
+const cv = $("red"), ctx = cv.getContext("2d");
+let W = 0, H = 0, dpr = 1;
+const casa = { x: 0, y: 0, s: 1 };
+let cam = { ...casa };
+let base = document.createElement("canvas"), baseKey = "";
+let dim = 0;                  // 0: las dos partes iguales. 1 o 2: la otra parte se apaga
+let A = null;                 // la animación en curso (resultado y tiempos)
+
+function dec(b, T) { const s = atob(b), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return new T(u.buffer); }
+
+function tam() {
+  const r = $("lienzo").getBoundingClientRect();
+  dpr = window.devicePixelRatio || 1; W = r.width; H = r.height;
+  cv.width = W * dpr; cv.height = H * dpr; base.width = cv.width; base.height = cv.height; baseKey = "";
+}
+const escala = () => Math.min(W, H) / 2.25 * cam.s;
+const px = (x, y) => [W / 2 + (x - cam.x) * escala(), H / 2 + (y - cam.y) * escala()];
+
+function dibujaBase() {
+  const key = [cam.x, cam.y, cam.s, W, H, dim].join(",");
+  if (key === baseKey) return;
+  baseKey = key;
+  const b = base.getContext("2d");
+  b.setTransform(dpr, 0, 0, dpr, 0, 0);
+  b.clearRect(0, 0, W, H);
+  const { n, x, y, parent, dom, depth } = R, e = escala();
+  const ox = W / 2 - cam.x * e, oy = H / 2 - cam.y * e;
+  const vis = (X, Y) => X > -20 && X < W + 20 && Y > -20 && Y < H + 20;
+  const alfa = d => dim === 0 || dim === d ? 1 : 0.22;
+  // aristas curvas (dendrograma radial): más visibles arriba del árbol y muy tenues en las hojas
+  const opac = [0, 0.55, 0.42, 0.28, 0.13, 0.055];
+  for (const d of [1, 2]) {
+    for (let k = 1; k <= 5; k++) {
+      b.globalAlpha = alfa(d) * opac[k];
+      b.strokeStyle = d === 1 ? C.azul : C.verde;
+      b.lineWidth = k <= 2 ? 1.6 : k === 3 ? 1 : 0.7;
+      b.beginPath();
+      for (let i = 1; i < n; i++) {
+        if (dom[i] !== d || depth[i] !== k) continue;
+        const p = parent[i], X = ox + x[i] * e, Y = oy + y[i] * e, PX = ox + x[p] * e, PY = oy + y[p] * e;
+        if (!vis(X, Y) && !vis(PX, PY)) continue;
+        const rp = R.rad[p], a = R.ang[i];
+        b.moveTo(PX, PY); b.quadraticCurveTo(ox + rp * Math.cos(a) * e, oy + rp * Math.sin(a) * e, X, Y);
+      }
+      b.stroke();
+    }
+  }
+  // nodos: más grandes arriba del árbol; las hojas son puntos
+  const radio = [9, 8, 5, 2.8, 1.7, 1.15].map(r => r * Math.min(2.2, Math.max(1, Math.sqrt(cam.s))));
+  for (const d of [1, 2]) {
+    for (let k = 5; k >= 1; k--) {
+      b.fillStyle = d === 1 ? C.azul : C.verde;
+      b.globalAlpha = alfa(d) * (k === 5 ? 0.5 : k === 4 ? 0.7 : 1);
+      const r = radio[k];
+      b.beginPath();
+      for (let i = 1; i < n; i++) {
+        if (dom[i] !== d || depth[i] !== k) continue;
+        const X = ox + x[i] * e, Y = oy + y[i] * e;
+        if (!vis(X, Y)) continue;
+        b.moveTo(X + r, Y); b.arc(X, Y, r, 0, 6.2832);
+      }
+      b.fill();
+    }
+  }
+  b.globalAlpha = 1;
+  b.fillStyle = C.tinta; b.beginPath(); b.arc(ox + x[0] * e, oy + y[0] * e, radio[0], 0, 6.2832); b.fill();
+  // nombres: las dos partes siempre; compartimentos y lotes al acercarse
+  for (const [i, t] of R.etiquetas) {
+    if (depth[i] === 2 && cam.s < 1.7 && dom[i] === 2) continue;
+    const X = ox + x[i] * e, Y = oy + y[i] * e;
+    if (!vis(X, Y)) continue;
+    const grande = depth[i] <= 1;
+    let texto = t;
+    if (depth[i] === 1) {
+      texto = (dom[i] === 1 ? "Invernadero: " + fmtN(R.nI) : "Campo abierto: " + fmtN(R.nC)) + " nodos";
+      const lx = ox + (dom[i] === 1 ? -0.62 : 0.62) * e, ly = oy - 1.1 * e;
+      etiqueta(b, texto, lx, ly, 18, alfa(dom[i]), dom[i] === 1 ? C.azulOsc : C.verdeOsc);
+      continue;
+    }
+    etiqueta(b, texto, X, Y + (grande ? -14 : -9), grande ? 16 : 12, alfa(dom[i]));
+  }
+}
+
+function etiqueta(g, t, X, Y, tamano, alfa = 1, color = C.tinta) {
+  g.globalAlpha = alfa;
+  g.font = "700 " + tamano + "px Manrope, Arial";
+  g.textAlign = "center"; g.textBaseline = "bottom";
+  g.lineJoin = "round"; g.lineWidth = 5; g.strokeStyle = "#fff"; g.strokeText(t, X, Y);
+  g.fillStyle = color; g.fillText(t, X, Y);
+  g.globalAlpha = 1;
+}
+
+// ------------------------------------------------------------------ animación
+const T = { ruta: 0, lectura: 1300, dp: 3300, elige: 4800, responde: 6300, fin: 7600 };
+const ease = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+
+function encuadre(ids) {
+  if (!ids.length) return { ...casa };
+  let x0 = 9, x1 = -9, y0 = 9, y1 = -9;
+  for (const i of ids) { x0 = Math.min(x0, R.x[i]); x1 = Math.max(x1, R.x[i]); y0 = Math.min(y0, R.y[i]); y1 = Math.max(y1, R.y[i]); }
+  const lado = Math.max(x1 - x0, y1 - y0, 0.3) * 1.7;
+  return { x: (x0 + x1) / 2, y: (y0 + y1) / 2, s: Math.min(6, 2.25 / lado) };
+}
+
+function arranca(res) {
+  const rec = res.recorrido;
+  const foco = rec.elegidos.length || rec.precomputo.length
+    ? [...rec.camino.filter(i => R.depth[i] >= 2), ...rec.elegidos, ...rec.precomputo, ...rec.candidatos,
+       ...rec.podados.flatMap(([i, j]) => [i, j - 1])] : [];
+  A = { res, rec, t0: performance.now(), desde: { ...cam }, hasta: foco.length ? encuadre(foco) : { ...casa },
+        domN: rec.dominio === "invernadero" ? 1 : rec.dominio === "campo" ? 2 : 0 };
+  $("repetir").disabled = false;
+  pasos(res, -1);
+}
+
+function cuadro(now) {
+  requestAnimationFrame(cuadro);
+  if (!R) return;
+  let t = A ? now - A.t0 : 0;
+  if (A && A.res) {
+    dim = t > 500 && A.domN ? A.domN : 0;
+    if (!arrastrando && t >= T.lectura && t <= T.dp + 400) {
+      const k = ease(clamp((t - T.lectura) / (T.dp - T.lectura)));
+      cam = { x: A.desde.x + (A.hasta.x - A.desde.x) * k, y: A.desde.y + (A.hasta.y - A.desde.y) * k,
+              s: A.desde.s * Math.pow(A.hasta.s / A.desde.s, k) };
+    }
+    pasos(A.res, t);
+  }
+  dibujaBase();
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.drawImage(base, 0, 0);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  if (!A) { pulso(now, 0); return; }
+  if (A.esperando) { pulso(now, 0); return; }
+  const rec = A.rec, color = A.domN === 1 ? C.azulOsc : C.verdeOsc;
+  // 1. enrutador: arista de la raíz a la parte
+  const kRuta = clamp(t / 900);
+  if (rec.camino.length > 1) arista(0, rec.camino[1], C.tinta, 5, kRuta);
+  if (!A.domN) pulso(now, 0);
+  // 2. lectura: el camino baja nivel por nivel
+  const kLec = clamp((t - T.lectura) / (T.dp - T.lectura));
+  const prof = 1 + kLec * 4;
+  for (const i of rec.camino) {
+    if (i === 0 || i === rec.camino[1]) continue;
+    const d = R.depth[i];
+    if (d - 1 > prof) continue;
+    arista(R.parent[i], i, color, 4, clamp(prof - (d - 1)));
+  }
+  // 3. dp: candidatos con utilidad
+  const kCand = clamp((t - T.dp) / 700);
+  if (kCand > 0 && rec.candidatos.length) {
+    const e = escala(), r = Math.max(2.2, Math.min(5, 1.2 * Math.sqrt(cam.s)));
+    ctx.globalAlpha = kCand * (t < T.elige ? 0.75 + 0.25 * Math.sin(now / 160) : 0.55);
+    ctx.strokeStyle = A.domN === 1 ? C.azul : C.verde; ctx.lineWidth = 1.6; ctx.fillStyle = "#fff";
+    ctx.beginPath();
+    for (const i of rec.candidatos) { const [X, Y] = px(R.x[i], R.y[i]); ctx.moveTo(X + r, Y); ctx.arc(X, Y, r, 0, 6.2832); }
+    ctx.fill(); ctx.stroke(); ctx.globalAlpha = 1;
+  }
+  // 4. elegidos y precómputo
+  const kEl = clamp((t - T.elige) / 900);
+  if (kEl > 0) {
+    for (const [i, j] of rec.podados) {          // el subárbol que poda el precómputo
+      ctx.globalAlpha = 0.85 * kEl; ctx.fillStyle = C.ambarClaro; ctx.strokeStyle = C.ambar; ctx.lineWidth = 1.4;
+      const r = Math.max(2, Math.min(4, Math.sqrt(cam.s)));
+      ctx.beginPath();
+      for (let k = i + 1; k < j; k++) { const [X, Y] = px(R.x[k], R.y[k]); ctx.moveTo(X + r, Y); ctx.arc(X, Y, r, 0, 6.2832); }
+      ctx.fill(); ctx.stroke(); ctx.globalAlpha = 1;
+    }
+    rec.elegidos.forEach((i, k) => {
+      const kk = clamp(kEl * 1.6 - k / Math.max(1, rec.elegidos.length) * 0.6);
+      if (kk <= 0) return;
+      punto(i, C.verdeOsc, "#fff", 7 * (0.6 + 0.4 * kk), kk);
+    });
+    for (const i of rec.precomputo) punto(i, C.ambar, C.ambarClaro, 10 * (0.6 + 0.4 * kEl), kEl, true);
+  }
+  // nombres del camino
+  if (t > T.lectura) {
+    const vistos = [];
+    for (const i of [...rec.camino.slice(1), ...rec.precomputo, ...rec.elegidos.slice(0, 3)]) {
+      const nom = rec.etiquetas[i]; if (!nom) continue;
+      const d = R.depth[i]; if (d - 1 > prof + 0.5) continue;
+      const [X, Y] = px(R.x[i], R.y[i]);
+      if (vistos.some(([a, b]) => Math.abs(a - X) < 120 && Math.abs(b - Y) < 18)) continue;
+      vistos.push([X, Y]);
+      etiqueta(ctx, nom, X, Y - 12, 14, clamp((t - T.lectura) / 500), rec.precomputo.includes(i) ? "#5a3300" : C.tinta);
+    }
+  }
+}
+
+function arista(p, i, color, ancho, k) {
+  if (k <= 0) return;
+  const [X0, Y0] = px(R.x[p], R.y[p]), [X1, Y1] = px(R.x[i], R.y[i]);
+  ctx.strokeStyle = color; ctx.lineWidth = ancho; ctx.lineCap = "round";
+  const e = escala(), rp = R.rad[p], a = R.ang[i];
+  const [CX, CY] = [W / 2 + (rp * Math.cos(a) - cam.x) * e, H / 2 + (rp * Math.sin(a) - cam.y) * e];
+  ctx.beginPath(); ctx.moveTo(X0, Y0);
+  if (k >= 1) ctx.quadraticCurveTo(CX, CY, X1, Y1);
+  else {                                         // el tramo ya dibujado de la curva (de Casteljau)
+    const ax = X0 + (CX - X0) * k, ay = Y0 + (CY - Y0) * k, bx = CX + (X1 - CX) * k, by = CY + (Y1 - CY) * k;
+    ctx.quadraticCurveTo(ax, ay, ax + (bx - ax) * k, ay + (by - ay) * k);
+  }
+  ctx.stroke();
+  if (k >= 1) { ctx.fillStyle = color; ctx.beginPath(); ctx.arc(X1, Y1, ancho * 1.1, 0, 6.2832); ctx.fill(); }
+}
+
+function punto(i, relleno, anillo, r, a, cuadrado = false) {
+  const [X, Y] = px(R.x[i], R.y[i]);
+  ctx.globalAlpha = a;
+  ctx.fillStyle = anillo; ctx.beginPath(); ctx.arc(X, Y, r + 3, 0, 6.2832); ctx.fill();
+  ctx.strokeStyle = relleno; ctx.lineWidth = 2; ctx.stroke();
+  ctx.fillStyle = relleno; ctx.beginPath();
+  if (cuadrado) ctx.rect(X - r * 0.7, Y - r * 0.7, r * 1.4, r * 1.4); else ctx.arc(X, Y, r * 0.72, 0, 6.2832);
+  ctx.fill(); ctx.globalAlpha = 1;
+}
+
+function pulso(now, i) {
+  const [X, Y] = px(R.x[i], R.y[i]), k = (now % 1200) / 1200;
+  ctx.strokeStyle = C.tinta; ctx.globalAlpha = 1 - k; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.arc(X, Y, 10 + 26 * k, 0, 6.2832); ctx.stroke(); ctx.globalAlpha = 1;
+}
+
+// ------------------------------------------------------------------ panel de pasos
+function formato(v) {
+  if (v === null || v === undefined) return "";
+  if (typeof v === "number") return Math.abs(v) >= 100 ? fmtN(Math.round(v * 10) / 10) : String(Number(v.toPrecision(4)));
+  if (Array.isArray(v)) return v.map(formato).join(", ");
+  if (typeof v === "object") return Object.entries(v).map(([k, x]) => k.split("|").slice(-1)[0] + ": " + formato(x)).join("; ");
+  return String(v);
+}
+
+function pasos(res, t) {
+  const rec = res.recorrido, parte = res.dominio === "invernadero" ? "Invernadero" : res.dominio === "campo" ? "Campo abierto" : null;
+  const ctxT = res.contexto ? res.contexto.tokens : null, total = R ? R.n : 0;
+  const lect = res.lectura || {};
+  const cal = res.calculo, ver = res.verificacion;
+  const verTxt = cal === "igual" ? "<b>Coincide</b> con el cálculo exacto." : cal === "corregida" ? "<b>Corrigió</b> al modelo con el cálculo exacto."
+               : cal === "sin_calculo" ? "No hubo cálculo con qué comparar." : "No llegó a esta parte.";
+  const campoTxt = ver && ver.estado ? " Satélite contra campo: <b>" + ver.estado.replaceAll("_", " ") + "</b>." : "";
+  const rev = res.revisor;
+  const L = [
+    ["Enrutador", parte ? "<b>" + parte + "</b>, " + (POR[res.ruta.por] || res.ruta.por) + ". Sin modelo, " + formato(res.ruta.ms) + " ms."
+                        : "<b>No sabe de qué parte es</b>: " + (res.abstencion || "pide aclaración") + "."],
+    ["Lectura de la pregunta", lect.estado ? (LECTURA[lect.estado] || lect.estado) + (res.que ? ": <b>" + res.que + "</b>." : ".") : "Sin lectura."],
+    ["DP con precómputo", rec.elegidos.length || rec.precomputo.length
+      ? "<b>" + fmtN(rec.n_candidatos) + "</b> candidatos con utilidad de " + fmtN(total) + " nodos. Eligió <b>" + (rec.elegidos.length + rec.precomputo.length) + "</b>"
+        + (rec.precomputo.length ? ", con " + rec.precomputo.length + " precómputo que poda su subárbol" : "") + "."
+        + (ctxT ? " Contexto de <b>" + fmtN(ctxT) + " tokens</b>" + (res.contexto.B ? " (presupuesto " + fmtN(res.contexto.B) + ")." : ".") : "")
+      : "No eligió contexto."],
+    ["Qwen3-1.7B responde", res.llm ? "Leyó <b>" + fmtN((res.tokens.entrada || {}).respuesta || 0) + " tokens</b> y escribió: «" + res.llm.trim().slice(0, 90) + "»." : "No se le preguntó."],
+    ["Verificador", verTxt + campoTxt],
+    ["Revisor Qwen3-4B", rev ? (rev.acepta ? "<b>Acepta</b>: el dato sí responde la pregunta." : "<b>Calla</b>: no está seguro de que el dato responda.")
+                         : "No hizo falta."],
+  ];
+  const lim = [T.ruta, T.lectura, T.dp, T.elige, T.responde, T.responde + 600];
+  const cont = $("pasos");
+  if (cont.children.length !== L.length || cont.dataset.id !== String(A ? A.t0 : 0)) {
+    cont.innerHTML = L.map(([tt, d], k) => '<div class="paso"><div class="n">' + (k + 1) + '</div><div class="t">' + tt + '</div><div class="d">' + d + "</div></div>").join("");
+    cont.dataset.id = String(A ? A.t0 : 0);
+  }
+  [...cont.children].forEach((el, k) => el.classList.toggle("on", t >= lim[k]));
+  const fin = t >= T.responde;
+  const box = $("respuesta");
+  box.style.display = fin ? "block" : "none";
+  if (fin && box.dataset.id !== cont.dataset.id) {
+    box.dataset.id = cont.dataset.id;
+    const calla = res.respuesta === null || res.respuesta === undefined;
+    const ac = calla && res.aclaracion && res.aclaracion.opciones && res.aclaracion.opciones.length ? res.aclaracion : null;
+    box.classList.toggle("calla", calla);
+    $("resEti").textContent = ac ? "Necesito un dato" : calla ? "Prefiere callar" : "Respuesta" + (res.ms ? " en " + (res.ms / 1000).toFixed(2) + " s" : "");
+    $("resNum").innerHTML = ac ? ac.pregunta : calla ? (res.abstencion || "No tiene ese dato").replace(/^./, c => c.toUpperCase())
+                                  : formato(res.respuesta) + (res.unidad && typeof res.respuesta === "number" ? " <small>" + res.unidad + "</small>" : "");
+    $("resQue").textContent = res.que || "";
+    const fu = calla && res.aclaracion && res.aclaracion.por === "fuera" ? res.aclaracion : null;
+    if (fu) { $("resEti").textContent = "No lo tengo"; $("resNum").textContent = fu.pregunta; $("resQue").textContent = fu.nota; }
+    $("aclara").innerHTML = "";
+    if (ac) encuesta($("aclara"), ac, res.texto, (t, dominio) => { $("texto").value = t; preguntar(t, dominio); });
+    $("aclara").style.display = ac ? "block" : "none";
+    $("ctx").style.display = res.contexto_texto ? "block" : "none";
+    $("tok").innerHTML = tokensHTML(res);
+    $("ctxTxt").textContent = res.contexto_texto || "";
+  }
+  const sb = $("sobre");
+  const chips = ['<span class="chip"><b>' + fmtN(total) + "</b> nodos en la red</span>"];
+  if (t >= T.dp && rec.n_candidatos) chips.push('<span class="chip"><b>' + fmtN(rec.n_candidatos) + "</b> candidatos</span>");
+  if (t >= T.elige && ctxT) chips.push('<span class="chip"><b>' + fmtN(ctxT) + "</b> tokens de contexto</span>");
+  if (t >= T.responde && res.tokens) chips.push('<span class="chip"><b>' + fmtN(res.tokens.total) + "</b> tokens en total</span>");
+  const h = chips.join("");
+  if (sb.innerHTML !== h) sb.innerHTML = h;
+}
+
+// cuántos tokens usó la pregunta en total, por modelo
+function tokensHTML(res) {
+  const k = res.tokens;
+  if (!k) return "";
+  if (!k.total) return '<div class="tot">0 tokens <small>(no llegó a ningún modelo)</small></div>';
+  const e = k.entrada || {}, campo = res.dominio === "campo";
+  const filas = [];
+  if (e.lectura) filas.push(["Lectura de la pregunta (Qwen3-1.7B con LoRA)", e.lectura]);
+  if (e.respuesta) filas.push(["Qwen3-1.7B responde" + (res.contexto ? ", con " + fmtN(res.contexto.tokens) + " de contexto de la DP" : ""), e.respuesta]);
+  if (e.grande) filas.push([campo ? "Qwen3-4B: lectura del campo y revisor" : "Revisor Qwen3-4B", e.grande]);
+  if (k.total_salida) filas.push(["Tokens que escribieron los modelos", k.total_salida]);
+  const m = res.kv, B = b => b >= 1048576 ? (b / 1048576).toFixed(1) + " MB" : Math.round(b / 1024) + " KB";
+  if (m) filas.push([m.modo === "turboquant" ? "Caché KV con TurboQuant, claves " + m.bits_k + " y valores " + m.bits_v + " bits (normal: " + B(m.normal_bytes) + ")"
+                                             : "Caché KV de la respuesta (con TurboQuant 6 bits: " + B(m.modos.k8v4) + ")", B(m.en_uso_bytes)]);
+  return '<div class="tot">' + fmtN(k.total) + " tokens en total <small>(" + fmtN(k.total_entrada) + " leídos, " + fmtN(k.total_salida) + " escritos)</small></div>"
+       + "<ul>" + filas.map(([a, b]) => "<li><span>" + a + "</span><b>" + (typeof b === "number" ? fmtN(b) : b) + "</b></li>").join("") + "</ul>";
+}
+
+// caché KV: normal o TurboQuant (se recuerda entre las dos ventanas)
+let kv = "";
+try { kv = localStorage.getItem("kv") || ""; } catch (e) { kv = ""; }
+if (!["", "k8v4", "k8v2", "k4v4"].includes(kv)) kv = "";
+function pintaKV() { [...$("kv").children].forEach(b => b.classList.toggle("on", b.dataset.kv === kv)); }
+$("kv").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; kv = b.dataset.kv; try { localStorage.setItem("kv", kv); } catch (x) {} pintaKV(); });
+pintaKV();
+
+// la encuesta: la pregunta de vuelta va arriba en la tarjeta. Aquí van las opciones, una por renglón, y al final
+// «otra cosa» para escribir, que completa la pregunta con la plantilla o pegándola al final
+function encuesta(box, a, base, elegir) {
+  const n = document.createElement("div"); n.className = "nota";
+  n.textContent = (a.nota ? a.nota + " " : "") + "Elige una opción" + (a.libre ? " o escribe otra cosa." : "."); box.appendChild(n);
+  const ops = document.createElement("div"); ops.className = "ops"; box.appendChild(ops);
+  a.opciones.forEach((o, k) => {
+    const b = document.createElement("button"); b.className = "op"; b.type = "button";
+    b.innerHTML = '<span class="n">' + (k + 1) + "</span><span><b></b>" + (o.detalle ? "<small></small>" : "") + "</span>";
+    b.querySelector("b").textContent = o.etiqueta;
+    if (o.detalle) b.querySelector("small").textContent = o.detalle;
+    b.onclick = () => elegir(o.texto, o.dominio);
+    ops.appendChild(b);
+  });
+  if (a.libre) {
+    const f = document.createElement("label"); f.className = "op otra";
+    f.innerHTML = '<span class="n">' + (a.opciones.length + 1) + '</span><input type="text" aria-label="Otra cosa">';
+    const inp = f.querySelector("input");
+    const k = a.libre.indexOf("por ejemplo");
+    inp.placeholder = k >= 0 ? "Otra cosa, " + a.libre.slice(k) : "Otra cosa";
+    inp.addEventListener("keydown", e => {
+      if (e.key !== "Enter") return;
+      e.preventDefault();
+      let t = inp.value.trim();
+      if (!t) return;
+      if (!t.includes("?")) {
+        if (a.plantilla) t = a.plantilla.replace("{}", t);
+        else {
+          let s = base.trim(), fin = "";
+          while (s && "?¿. ".includes(s[s.length - 1])) { if (s[s.length - 1] === "?") fin = "?"; s = s.slice(0, -1); }
+          t = s + (t.startsWith(",") ? "" : " ") + t + (fin || "?");
+        }
+      }
+      elegir(t, null);
+    });
+    ops.appendChild(f);
+  }
+}
+
+// ------------------------------------------------------------------ preguntar
+async function preguntar(texto, dominio) {
+  texto = (texto || "").trim();
+  if (!texto || !R) return;
+  $("preguntar").disabled = true;
+  $("respuesta").style.display = "none";
+  A = { esperando: true, t0: 0 };
+  $("pasos").innerHTML = '<div class="paso on"><div class="n">…</div><div class="t">Pensando</div><div class="d">El programa corre en esta Mac, sin internet.</div></div>';
+  cam = { ...casa }; baseKey = "";
+  try {
+    const r = await fetch("/api/preguntar", { method: "POST", headers: { "Content-Type": "application/json" },
+                                              body: JSON.stringify({ texto, dominio, kv }) });
+    const res = await r.json();
+    if (res.error) throw new Error(res.error);
+    arranca(res);
+  } catch (e) {
+    A = null;
+    $("pasos").innerHTML = '<div class="paso on"><div class="n">!</div><div class="t">Algo falló</div><div class="d">' + e.message + "</div></div>";
+  } finally {
+    $("preguntar").disabled = false;
+  }
+}
+
+$("preguntar").onclick = () => preguntar($("texto").value);
+$("texto").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); preguntar($("texto").value); } });
+$("repetir").onclick = () => { if (A && A.res) { cam = { ...casa }; arranca(A.res); } };
+$("todo").onclick = () => { cam = { ...casa }; if (A) A.hasta = { ...casa }; };
+
+// zoom y arrastre
+let arrastrando = false, ult = null;
+cv.addEventListener("wheel", e => {
+  e.preventDefault();
+  const r = cv.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top, e0 = escala();
+  const wx = cam.x + (mx - W / 2) / e0, wy = cam.y + (my - H / 2) / e0;
+  cam.s = clamp(cam.s * Math.exp(-e.deltaY * 0.0015), 0.6, 40);
+  const e1 = escala(); cam.x = wx - (mx - W / 2) / e1; cam.y = wy - (my - H / 2) / e1;
+  if (A) A.hasta = { ...cam };
+}, { passive: false });
+cv.addEventListener("mousedown", e => { arrastrando = true; ult = [e.clientX, e.clientY]; cv.classList.add("arrastra"); });
+window.addEventListener("mouseup", () => { arrastrando = false; cv.classList.remove("arrastra"); });
+window.addEventListener("mousemove", e => {
+  if (arrastrando) {
+    const e0 = escala(); cam.x -= (e.clientX - ult[0]) / e0; cam.y -= (e.clientY - ult[1]) / e0; ult = [e.clientX, e.clientY];
+    if (A) A.hasta = { ...cam };
+    return;
+  }
+  const tip = $("tip"), r = cv.getBoundingClientRect();
+  if (!A || !A.rec || e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) { tip.style.display = "none"; return; }
+  const mx = e.clientX - r.left, my = e.clientY - r.top;
+  let mejor = null, dm = 14;
+  for (const i of [...A.rec.camino, ...A.rec.elegidos, ...A.rec.precomputo]) {
+    const [X, Y] = px(R.x[i], R.y[i]), d = Math.hypot(X - mx, Y - my);
+    if (d < dm && A.rec.etiquetas[i]) { dm = d; mejor = i; }
+  }
+  if (mejor === null) { tip.style.display = "none"; return; }
+  tip.textContent = A.rec.etiquetas[mejor] + (A.rec.precomputo.includes(mejor) ? " (precómputo)" : A.rec.elegidos.includes(mejor) ? " (elegido)" : "");
+  tip.style.display = "block"; tip.style.left = (mx + 14) + "px"; tip.style.top = (my + 10) + "px";
+});
+window.addEventListener("resize", tam);
+
+// ------------------------------------------------------------------ arranque
+async function espera() {
+  const r = await fetch("/api/estado").then(r => r.json()).catch(() => ({ estado: "sin conexión" }));
+  const ok = r.estado === "listo";
+  $("estado").classList.toggle("ok", ok);
+  $("estadoTxt").textContent = ok ? "Listo, corriendo en esta Mac" : r.estado.startsWith("error") ? r.estado : "Cargando modelos y datos";
+  if (r.ejemplos && !$("ejemplos").children.length) {
+    const nom = { invernadero: "Invernadero", campo: "Campo", ajena: "No es del rancho" };
+    $("ejemplos").innerHTML = r.ejemplos.map(x => '<button class="ej"><span class="parte ' + x.parte + '">' + nom[x.parte] + "</span><br>" + x.texto + "</button>").join("");
+    [...$("ejemplos").children].forEach((b, k) => b.onclick = () => { $("texto").value = r.ejemplos[k].texto; preguntar(r.ejemplos[k].texto); });
+  }
+  if (!ok) return setTimeout(espera, 1500);
+  const d = await fetch("/api/red").then(r => r.json());
+  R = { n: d.n, nI: d.nI, nC: d.nC, x: dec(d.x, Float32Array), y: dec(d.y, Float32Array), parent: dec(d.parent, Int32Array),
+        dom: dec(d.dom, Uint8Array), depth: dec(d.depth, Uint8Array), etiquetas: d.etiquetas };
+  R.rad = new Float32Array(R.n); R.ang = new Float32Array(R.n);
+  for (let i = 0; i < R.n; i++) { R.rad[i] = Math.hypot(R.x[i], R.y[i]); R.ang[i] = Math.atan2(R.y[i], R.x[i]); }
+  $("cargando").style.display = "none";
+  $("preguntar").disabled = false;
+  $("sobre").innerHTML = '<span class="chip"><b>' + fmtN(R.n) + "</b> nodos en la red</span>";
+}
+tam();
+requestAnimationFrame(cuadro);
+espera();
+</script>
+</body>
+</html>
